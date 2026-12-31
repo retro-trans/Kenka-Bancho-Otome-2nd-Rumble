@@ -1,0 +1,30 @@
+# Game files, licences, saves and local builds
+/incoming/
+/work/output/
+/work/source/
+/work/emulator/
+/work/qa/
+/work/playtests/
+*.pkg
+*.bin
+*.rif
+*.sfo
+*.suprx
+*.xdelta
+/tools/*.notes.txt
+/tools/*.zrif.txt
+/tools/zrif_decode.py
+
+# Captures from the game. The help sample is needed by tools/tutorials.py.
+/work/ui/*/
+*.log
+session.jsonl
+
+# Working translations hold Japanese text. Only *.en.json is shared.
+/work/translation/en/*.txt
+/work/translation/**/*.json
+!/work/translation/**/*.en.json
+
+__pycache__/
+*.py[cod]
+/.claude/

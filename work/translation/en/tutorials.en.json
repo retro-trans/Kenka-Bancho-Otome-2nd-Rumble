@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tutorial:b-1",
+    "source_sha256": "87a78243b3cfde82c12939643f2237261872133def54f84642334dd187ee0119",
+    "en": "1   Choose an Expression\n\nStaring someone down is how you challenge them to a fight.\n\nThree of nine expressions appear at random.\nYour choice determines which taunt you'll get in the next round.\nChoose Hit to skip the taunt round and go straight to the fight.\nYou'll start at a disadvantage if you do.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:ev_mission_7",
+    "source_sha256": "a634b9defe501696fa1d5660ffa23d941b63dc83d11cc94cad3ac27a569dd5ad",
+    "en": "New Mission\nWin the fight for the somen noodles and claim your prize!\nSelect the red exclamation mark on the map, then win the fight.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-3-3",
+    "source_sha256": "af01471de1d30b4e3b7ecead507f39173fc8d6e4d2895283e15c890a562f1aa2",
+    "en": "3-3   Fight Results\n\nWin a fight to raise your Guts. If you lose, choose Get Up to try again.\n\nFights you start by choosing Stare Down are optional encounters.\nYou can fight people who normally avoid battles, or even beat\nthe legendary Houoh Onigashima. These wins don't change the story.\nTo make a win count in the story, beat them in a main story fight.\nMain story battles don't raise Guts.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:ev_mission_6",
+    "source_sha256": "7e4cc83dc656befc3146afa1c1ce62453dac1bcfbd387645691d3d70cc244ca9",
+    "en": "New Mission\nBefore the June 8 sports festival, help the second-years\nfend off attacks from the first-years.\nSelect the red exclamation mark on the map, then win the fight.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-3-2",
+    "source_sha256": "95128b375fced6c417d7bdf34228f8888f57040525432ed8636a75bee5f48bb9",
+    "en": "3-2   Group Fight\n\nFight alongside your allies against a group of enemies.\n\nYour allies join the fight, but you only control your own character.\nMore enemies may join after the fight starts.\n\nThe fight continues if an ally falls, but you lose if you're knocked out.\nDefeat every opponent before time runs out to win.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-2-1",
+    "source_sha256": "bc0f2295385d819d4554748e0a0a217ddd07b547d35c336133f88db102c0030b",
+    "en": "2-1   Memorize the Taunt\n\nIntimidate your opponent with a fierce taunt.\nThis is the phrase you'll need to repeat in the taunt round.\nYou'll only see it once, so remember it!",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:c-1",
+    "source_sha256": "ebf74989a21f9b53111219bcc9722aba2389185a6addc929fccbcc8fd05a8944",
+    "en": "Events\n\nChoose Talk or Stare Down.\n\nTalk to spend time with the character.\nStare Down to challenge them to a fight.\n\nTo enter a character's route, choose their\nindividual event on the map.\nRaise their affection to unlock these events.\nChoose Talk when you meet them to grow closer.\nThe effect shown above appears\nwhen their affection is high.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-2-2",
+    "source_sha256": "b9d84d2e0a1ac3c00db892021db819aa6323480dc72fdbcff806972845fb2127",
+    "en": "2-2   Taunt Round\n\nChoose the words that match the taunt you just saw.\nUse Circle, Cross, Triangle and Square to pick your answers.\nWatch the timer! There are also hidden taunts\nthat differ from the one you were shown.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-2-3",
+    "source_sha256": "ab7954549978d912ade2f7a56b847259ac6fa52f6f0fb7f2b985dfd9f8c67197",
+    "en": "2-3   Taunt Results\n\nYou'll see the taunt you put together.\nGet it right to start the fight with an advantage.\nChoose the wrong words or run out of time\nand you'll start at a disadvantage.\n\nYour opponent reacts to your taunt.\nTheir response depends on whether you got it\nright and on the words you chose.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:a-1",
+    "source_sha256": "74accd2d01c0c55b5938e72c639244bcf224180d7b4a9572f971fc788a5ea4b7",
+    "en": "Map Selection\n\nChoose between the School and Town maps.\nAfter school, press L or R to switch maps\nwhen both are available.\nSome days and times have no free activities.\n\nEach icon marks a different kind of event.\nSelect a place and press Circle or tap it to go there.\nA character icon tells you who you'll meet\nat that location.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:b-3-1",
+    "source_sha256": "0178a8efd071650b606f8c087527a42c049b07be6c73ce4c6316c45e341f44e7",
+    "en": "3-1   One-on-One\n\nFight one opponent at a time.\n\nMove with the D-pad or left stick.\nYou'll land a hit when your opponent is inside the red area in front of you.\nPress Circle to attack. Press it three times in a row for a combo.\nThe skill gauge fills over time and when you land or take hits.\nWhen the skill icon lights up, press Triangle to unleash a special move.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:ev_mission_5",
+    "source_sha256": "82deabbe12fcb463f94a20c828955e9f749551444c365b5147ca6f1ab44a8d95",
+    "en": "New Mission\nSettle the dispute between the first-years and rival students!\nSelect the red exclamation mark on the map, then win the fight.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:d-1",
+    "source_sha256": "0c254425cd2625f5ccf1fc3417d8f84fe8ff90da5b831ab770b6fa2fb2836d70",
+    "en": "Guts and Grace\n\nYour Guts and Grace reflect your masculine and feminine sides.\nYour choices in the story, encounters and individual events\ncan raise either stat.\nWinning fights in encounters also raises Guts.\n\nYour ending depends on your Guts and Grace levels.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:c-2",
+    "source_sha256": "a9f88d31de05d875f2cc69a0aad477fd7e40338ee7081f730d95bbf221b1d3f6",
+    "en": "Missions\n\nThe story will give you missions to complete.\nMeet each mission's requirements by the deadline.\n\nLook for the red exclamation mark on the map.\nMiss the deadline and it's game over.",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:ev_mission_4",
+    "source_sha256": "82c7777ca4eda4e057f9794669b7ccf10e67d5fadd0508ee32812e5612030309",
+    "en": "New Mission\nFight off the first-years who mistook you for their target.\nSelect the red exclamation mark on the map, then win the fight.",
+    "stage": "proofread"
+  }
+]

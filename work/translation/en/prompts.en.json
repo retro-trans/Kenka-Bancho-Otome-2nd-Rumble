@@ -1,0 +1,170 @@
+[
+  {
+    "id": "prompt:1351941",
+    "source_sha256": "f497ed2ba23cc740f110b311f4b1e751a37b345ade0bc5418e00ae0a0e7d0850",
+    "en": "Hinako",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1360211",
+    "source_sha256": "82db31a9189a013ecf7c5b9fd6c192ec4d3b8f481029ff28cf4fe8ab4cc38687",
+    "en": "Rewind to this scene?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1360375",
+    "source_sha256": "28aba230333bf570d689b94f77e92d114abc856012497d6e8b19e79aa79266d4",
+    "en": "Quick save?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1360459",
+    "source_sha256": "f11d47eb3ea34224b414a3cb899eceb2c46f1e90447a366ecbc167509107f06c",
+    "en": "Quick load?\nUnsaved data lost.",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1360673",
+    "source_sha256": "c0be05872a9bba604257796ad1e3d0757557d973b04129ead17cf2ac3fafba99",
+    "en": "Skip to choice?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1363101",
+    "source_sha256": "0320df466192d6879a6235d33cf1b311ead3c5ee3130352141bbd1e1a63fb25d",
+    "en": "Skip battle?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1365557",
+    "source_sha256": "03125db3014ac31b9e49d95c1d9f7eef79fdda4c9a03afaab578bf4f94762af5",
+    "en": "Return to title?\nSave first to continue from here.",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1365663",
+    "source_sha256": "de94111c641b315548faf7cb15e2be26a96e7e39c619e3a4f37d4ccf8d705c8e",
+    "en": "Return to title?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1365721",
+    "source_sha256": "7c1ad789b1c91bfe580c958a2402022c6dc08229636f9552b21fd8020b415945",
+    "en": "Back to gallery?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1365759",
+    "source_sha256": "680905581a77126e48961ad0c90aac9a9682d9bb4ab53ee1f2bad89c1aeaf0f5",
+    "en": "Return to replay?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1369467",
+    "source_sha256": "f638af7005ab4a211da84e9e2df762df2185075feaf770ccf426cbd1ce8a0af1",
+    "en": "Replay this scene?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1369933",
+    "source_sha256": "15a9b90f357fe4fb77b150cfb30115f41a1495a4b8ee44dc81c776dd103fc1d7",
+    "en": "Reset all?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1369957",
+    "source_sha256": "aaa9ad1dea62debeeb9c4a82b201e04dd95a16d30cc47b5c31028dcde881ee9e",
+    "en": "Apply changes?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1369995",
+    "source_sha256": "3f54e36865baf2a0612fe9029530f98eeef7612895d51d3f628a1fae75af7f06",
+    "en": "Unsaved changes.\nDiscard them?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1386399",
+    "source_sha256": "4d5d7cd2f33503a4ac6075c5b86450785fdf7bcb9f35a045291bbf08d194fcb6",
+    "en": "Check trophies",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1386451",
+    "source_sha256": "4c316ebfc23bbf085e632b32926403babb37e6162539c4fff5201255b64738ee",
+    "en": "Loading files",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1387833",
+    "source_sha256": "ece87f0f5d5a8d7d9ac4beb7301d547492cddb5b6814f625bdc7f22db98707bf",
+    "en": "Use ",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1387843",
+    "source_sha256": "0dabf46687cd76ae57fe64485f94e72fe5b3f4ae1f458efe77c2fbc0b439421a",
+    "en": " as name?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1388223",
+    "source_sha256": "54f2906696637d2d1b8c6366d6791ced17f7aad9623e10d6b3e5114e0a11ff62",
+    "en": "Use 2-5 characters",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1389249",
+    "source_sha256": "626e7880883a95eb87b0dd13040d4f367b9938e124aa4a7580406ad8681d8324",
+    "en": "Start this scene?",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1389997",
+    "source_sha256": "72d2d8afcf5589cb043fc0b069dac7f598d26c2350ef245d817351ef0ebe599b",
+    "en": "Gallery art unlocked!",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1393456",
+    "source_sha256": "98479fa6a58a9a52f7f316747bfca03240cebafba97e1d7c4ae439b246ee2524",
+    "en": "Kenka Bancho Otome 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1393860",
+    "source_sha256": "28789df798f47e9f75ded2058fe197ec603d2ab4fccb79986b4e5ac011c89759",
+    "en": "Saving data...",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1393894",
+    "source_sha256": "e4d4673a57d6c8e79a599d8da5727a4dc3dbf0d1cea7ab76db0c499e9f692229",
+    "en": "Save failed.",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1393932",
+    "source_sha256": "9f0436a89f9312a66f6cf8956e550893c22d89fe828557d4c803c77e9a061a27",
+    "en": "Loading data...",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1393968",
+    "source_sha256": "a6f506377c5020d8059726c0e09711eea6e31bdef4b946684becbab964693d4e",
+    "en": "Load failed.",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1394668",
+    "source_sha256": "0281505b4d508025d353a42abaf8113f15f4a6fe3b2fd6c60850f6b6d5c57a02",
+    "en": "/",
+    "stage": "proofread"
+  },
+  {
+    "id": "prompt:1394672",
+    "source_sha256": "c92503fc7f57fd5eca4869106de661f6487ed29ee276b1e2be1ed9d780bd093e",
+    "en": ",",
+    "stage": "proofread"
+  }
+]

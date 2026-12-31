@@ -1,0 +1,4604 @@
+[
+  {
+    "id": "options:system_skipspeed_off",
+    "source_sha256": "f3a12befca90fc9d172854af48a04257cf2f14e838eb4453c5ea096f8b316338",
+    "en": "Skip Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_mira_off",
+    "source_sha256": "bd5b907f0fc0e80f6c24a7eb8cdaa7784bdeebe665cf931eb463444036c3ca02",
+    "en": "Yuta Mirako",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_autospeed_on",
+    "source_sha256": "bcf1d9ab8b762e072c7fb1ebd9f25ba7829d832ed0c279d5cddcc41726b621c3",
+    "en": "Auto Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hoka_on",
+    "source_sha256": "caad24a5620439007810e00febb39374fe3ddfbe1d471b57cd01517462969a5f",
+    "en": "Other Characters",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kidoku_on",
+    "source_sha256": "f4ae96c1ffd3cb4937f6918b637a162d0fafa6692a5a5d2d18b9dbc95379afaa",
+    "en": "Read",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_kira",
+    "source_sha256": "7d2677439aa99755345515c55f9e944a9e761f6974b8867f5f7274a0966bbce1",
+    "en": "Enable or disable voice for\nRintaro Kira.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_sound_bgm",
+    "source_sha256": "c66799767ab7f3cd748882b81667ae92426b3b190432765fb0cc945d0e3278cd",
+    "en": "Adjust music volume.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_haikei",
+    "source_sha256": "741da3a885b266e2436401a90e551b18952a1f28d315a5122f160d49dbfbafd1",
+    "en": "Set the opacity of the\ntext box background.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_voice_on",
+    "source_sha256": "d06d63a5dbc44382220c532bc0004ba49feec551bd3ee596fdc579c0b7822dfa",
+    "en": "Voice Volume",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_se_on",
+    "source_sha256": "b1d6cad9f93cdc2091d5b8f0254db67d17b8aa2be768112bb73fc5e9ed0b21a5",
+    "en": "Sound Effects",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hika_on",
+    "source_sha256": "4acb53a90c7f30073dc7d9ff23bcd65460c145c5d4fea48e2e6d21bcba993216",
+    "en": "Hikaru Onigashima",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:wakusen_soundsystem",
+    "source_sha256": "62845750a3d37d844e8b131a297bd9812852ca9241bd164344bba9062e4dac73",
+    "en": "✚ Select   ○ Confirm   △ Reset   × Back",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_bgm_on",
+    "source_sha256": "f8012ab3b531a58825f1036253fc4de064cc01e3f80eb4238197d02172ce15dd",
+    "en": "Music Volume",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_kaowin",
+    "source_sha256": "5612d541722afe81af378971e77934cd8e2cfd368ae308aae9efc18f0e454588",
+    "en": "Show or hide the player's\nportrait in dialogue.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kyousei_off",
+    "source_sha256": "78450058102caef59313f24260f9672971bef04bb7cc5655ee4cef734eb72316",
+    "en": "All",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hou_on",
+    "source_sha256": "51766986093863730d5c72dde35de78d931dac1cf471be42d7f7404714ab41e6",
+    "en": "Houoh Onigashima",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_messagespeed",
+    "source_sha256": "f3407ecacc05e5ea6e0938643daa7fca8e7b053d967e1cf1e22545aa11119244",
+    "en": "Set how fast dialogue\nappears on screen.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_ten",
+    "source_sha256": "c74d4ae6ed40088eb17fbcec7e84f3b9f18cc977d97772d0c92cf3eac00b6afd",
+    "en": "Tenma",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_saka",
+    "source_sha256": "063203fbb6d040bab632b06abba7bbf05a627ad527df9543e17745050a15bb36",
+    "en": "Enable or disable voice for\nHaruo Sakaguchi.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hika_off",
+    "source_sha256": "f04b432721877366705dd178aa42cd4ae504f9fadeebdec77bcb7bbfa2f91574",
+    "en": "Hikaru Onigashima",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_hika",
+    "source_sha256": "5411c195424a44f14a6b9617e33051c3e32b4132f5a45bcdec77e252d582769a",
+    "en": "Enable or disable voice for\nHikaru Onigashima.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_kira",
+    "source_sha256": "932037f18986b6f721ffb27356c6cb049701927ab847efe05f083913c4355a35",
+    "en": "Kira",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_se_off",
+    "source_sha256": "7953e28218b1996b0be35aaf8b56a0156cd4458fca78b0d7fd9ac8af2643cd46",
+    "en": "Sound Effects",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_skipspeed_on",
+    "source_sha256": "c1585121aff8efee58a7de0add62cc1a6d0805594c4e5071dbd6b73e35a6eb56",
+    "en": "Skip Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_toto",
+    "source_sha256": "7480be1f10edaaed7b0daf426b646df8130468c452bb80b196c0752e1382a2bd",
+    "en": "Totomaru",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:wakusen_voice",
+    "source_sha256": "a6b293b2ba9ec34f9cf5326de7ac72b3046bee8cb7721386156437d17355b105",
+    "en": "✚ Select   ○ Confirm   △ Reset   × Back",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_voice_off",
+    "source_sha256": "ecc1ad56b19fa59e36d0a4ce93cf70d9757764b8e8a21a2b992d97ba1ff6208a",
+    "en": "Voice Volume",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_kon",
+    "source_sha256": "4a285cfafac5e934d2c3b505610de17480d00127e0992ee87ac9dd9403ebf320",
+    "en": "Konparu",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_off",
+    "source_sha256": "2aa842f22765d8f4a53b0e91a7cfb3c74b268e0895267cb27df2c114da4c122b",
+    "en": "System Voice",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_kira_on",
+    "source_sha256": "b60e4309aa92afec58d4917fe5acc3f3cd59c5004467bb1b70e3cfe3b2c9e62c",
+    "en": "Rintaro Kira",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_systemvoice",
+    "source_sha256": "728d673ea6d02bbdfbbc8b3adca1fce02c0e503ec517cf97144f6b571434fd5d",
+    "en": "Choose a character for\nthe system voice.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_hoka",
+    "source_sha256": "aa6c663c2edee77eb694a4563923e6796a364bca3123796be6511d8687f6587c",
+    "en": "Enable or disable voices\nfor other characters.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_batolu",
+    "source_sha256": "f27eb87732c2c8c3478e65fbc21a4dbfd52244eefc06088a96cd5b6f6d7a8eb1",
+    "en": "EASY: You can skip battles.\nNORMAL: Battles play as usual.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_batolu_off",
+    "source_sha256": "43e8b48bc48eddd9b79c8d3cd245eb9c1fec5f97c95fb6af575553d93e7ce0d9",
+    "en": "Battle Difficulty",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_saka_off",
+    "source_sha256": "66d247afb8d0d0c56c4642453dc84f711e371b8cf18781f41c8723ac53c41606",
+    "en": "Haruo Sakaguchi",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_sound_voice",
+    "source_sha256": "be4f88574468fc254db0ac9760d7d195dfe67b6ffef9ca4aba4b0cdda07c2778",
+    "en": "Adjust voice volume.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_kon_off",
+    "source_sha256": "fe340e2ba198a590e7ca71ec99355f8b817fbd25c644aa00c0c3721805d35b3e",
+    "en": "Takayuki Konparu",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_mira_on",
+    "source_sha256": "442ad3990ff261587cf1e10023fa5ac6f328a97dba807d9062de50acf3e5df50",
+    "en": "Yuta Mirako",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_messagespeed_on",
+    "source_sha256": "6a0acbd4f3557ac77951fd83d4062190d9b0ddee3bacdc84e17a3d27f89a90dc",
+    "en": "Text Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_toto_on",
+    "source_sha256": "3c077b6d56d55d93880a7264e373009127d6a90ed6255714a04be0b3d18789b3",
+    "en": "Totomaru Minowa",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_kon",
+    "source_sha256": "9a6f91daf9b0a4829ff63747768d702b9e25cafe8a8edf9b77a08db9eeae25cd",
+    "en": "Enable or disable voice for\nTakayuki Konparu.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_ten_on",
+    "source_sha256": "8dfdf97c9d9e481474f4126851ce63f7a762bd058c8952cdd8c6d84cd523c4bb",
+    "en": "Tenma Sagara",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_mira",
+    "source_sha256": "35d87d671bc3e0fb84906919df7e8eceadf6a941892506a916d045a666a76376",
+    "en": "Mirako",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kidoku_off",
+    "source_sha256": "eb1e628d1f95170d39c71a0b509c77564d2b40ae4fa70d67335a70e3275c98ab",
+    "en": "Read",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:dialog_no_off",
+    "source_sha256": "ed2af921a26bc6939141673bde9a683062ae16cd0cc5760e4cabbcfbb9b49a18",
+    "en": "No",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kaowin_on",
+    "source_sha256": "adedb955f402194dbb280b6671d4889ae7cba8b6616cedbc12a1931c016ae094",
+    "en": "Player Portrait",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_toto",
+    "source_sha256": "3bbc7c5028cdcdb8e79280764d9156353bf353b4c5b8f71a42f4ac64862c4f02",
+    "en": "Enable or disable voice for\nTotomaru Minowa.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_hika",
+    "source_sha256": "46c6d435522c679d833376475aebde878ab9e04ca33cccb379ea7dbe08861aa3",
+    "en": "Hikaru",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_skip_on",
+    "source_sha256": "265d2dffae1082a63a7cd3219b90d7bff35efa31edcafc4cc3851ebc1678d7ed",
+    "en": "Skip Mode",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_skip_off",
+    "source_sha256": "c8024b0cf2431e9b5617bce7245fa167cb33402f727363232047deb5d4b4b529",
+    "en": "Skip Mode",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_ten_off",
+    "source_sha256": "fe5609d55432f538ba2d160e189f82e506b4cd93ff5bce929fcd01fd265ad692",
+    "en": "Tenma Sagara",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_randam",
+    "source_sha256": "11a83137d4aaa635ead48de7ef7d03cafecc56b6ee5f875fe8f4d4bc1a177eb6",
+    "en": "Random",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_messagespeed_off",
+    "source_sha256": "72f107ca518e1afa1ff931b8d54bb79cb6eb8c4a67b0d4cebc2e80a62e8173f0",
+    "en": "Text Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_skipspeed",
+    "source_sha256": "0de72cb6ae1617a74ee659e386bce6e62291fa3f48680f4cdef3165d38f1ecd1",
+    "en": "Set how fast dialogue\nadvances in Skip mode.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_messagehaikei_on",
+    "source_sha256": "6e6228428d62fcdcad6a965bb887799c87fb73e48ab8621a3f8a4633450f1bb9",
+    "en": "Text Box Opacity",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_kira_off",
+    "source_sha256": "07ba7c951f7e0a9d47f774e594a05e64221adca7f15753d511921597b0ccb4b0",
+    "en": "Rintaro Kira",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_saka_on",
+    "source_sha256": "115a09bea6786e35038110a18334d30136003d9ba350b18bc7ff7e084b1a3b1b",
+    "en": "Haruo Sakaguchi",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:dialog_yes_off",
+    "source_sha256": "80b121dc167ddbd449994b66a181ecbd80005fc8bafc4dbdd1f8e70ec772dfc9",
+    "en": "Yes",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_skip",
+    "source_sha256": "bb0850b45ab78a0f74d4ad96c41433bd0fe46314a947885b4615fe95fb77f544",
+    "en": "Choose which text to skip.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:sound_bgm_off",
+    "source_sha256": "1e9131f78d1a5ee75dbef76079df93dd77c95d0ee163eb9610c84bd81ecb4fa0",
+    "en": "Music Volume",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_on",
+    "source_sha256": "96fd52d79c400c3a9059ba456e2ed4820eeb1b76d1b8f138f6991ecc8bebfdc8",
+    "en": "System Voice",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_sound_se",
+    "source_sha256": "51f888a35e437f7fe6fa7e85616895d67874d7cca66acd2a550c5f35c51849f0",
+    "en": "Adjust SFX volume.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_hou",
+    "source_sha256": "aad7484518f3ef87f82332121ff58bfe07618103952368a8401db86234c32864",
+    "en": "Houoh",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_toto_off",
+    "source_sha256": "233d52a2a25839f2fe893b050444bb1cf99a97dca49b87f01442894377b17838",
+    "en": "Totomaru Minowa",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_mira",
+    "source_sha256": "70748ad98dbe9cd569aec7f9e1b47f6d02821d2e4072cd2582b789c7853fbe44",
+    "en": "Enable or disable voice for\nYuta Mirako.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_systemvoice_saka",
+    "source_sha256": "3731382083f6216dcd281b633c45099a219394fec287d598e9a73be8d7182d44",
+    "en": "Sakaguchi",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hoka_off",
+    "source_sha256": "1c710b5ac8d43486b6b62bb7bf3c348491dfac0b619168271ddd1302ed949e1f",
+    "en": "Other Characters",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_batolu_on",
+    "source_sha256": "8e44711131a73ccbbcabe51249c8f47f49edd9b070103df1113fb72d897741f4",
+    "en": "Battle Difficulty",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_hou_off",
+    "source_sha256": "7bd3b059acb3d557c3644902406cbab5348f6ffb20c1442578e647ed3b50245e",
+    "en": "Houoh Onigashima",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:dialog_yes_on",
+    "source_sha256": "f259c33b8ba0da10f4e9d5c1adb2eeeae32ca50854dc19149d96f76f6801015a",
+    "en": "Yes",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_autospeed_off",
+    "source_sha256": "9a95e271a1cfc7793f9ece0b3630796bca1092127bf119d510bd95998f061c43",
+    "en": "Auto Speed",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:dialog_no_on",
+    "source_sha256": "081ba478589aa4f19647e48272a2e412b5ff216839795d1cfb84329e60a61027",
+    "en": "No",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:voice_kon_on",
+    "source_sha256": "e8092a16f1f6903548c14cfec89932bad6aaa996daf2faf0876677ac38cb035b",
+    "en": "Takayuki Konparu",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:icon",
+    "source_sha256": "0e4a77e2843cb862a14f16719cbe395f0da71d9cf3362b8b9c7773e4e195a4d7",
+    "en": "Options",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kyousei_on",
+    "source_sha256": "cd6da4c8a4d1bf579f5c700be22f015094046926fe8c21879e8d7d9106986733",
+    "en": "All",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_messagehaikei_off",
+    "source_sha256": "a18a7696a216bf81e79be5c653309655c79b88687233ceeabb35cf5ba7e163f2",
+    "en": "Text Box Opacity",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_hou",
+    "source_sha256": "4320895ab6528712e1cea8f8ed854f9cf39b87760bbe481017170ab8eedac516",
+    "en": "Enable or disable voice for\nHouoh Onigashima.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:system_kaowin_off",
+    "source_sha256": "6572dc3f70a88abc7c8c6738fbf14188b74743c5d75c05432fce3cf839e528b2",
+    "en": "Player Portrait",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_system_auto",
+    "source_sha256": "acf5c9ab0a14f7a66d14f45fb66dc17babc58afe9faf2b580aba0b2e07ff5462",
+    "en": "Set how fast dialogue\nadvances in Auto mode.",
+    "stage": "proofread"
+  },
+  {
+    "id": "options:text_voice_ten",
+    "source_sha256": "524c359ce70bd35f97d0ced0d37a3964fb36bf1d49f4b7ffb2e58cebe5b50bd2",
+    "en": "Enable or disable voice for\nTenma Sagara.",
+    "stage": "proofread"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_iriguti_on",
+    "source_sha256": "f72dc045646cd205235d11edd706f7c3d2748d5377ad5b3622dbbe7cd55aa2b5",
+    "en": "Entrance",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_UI_map_yazirushi_r",
+    "source_sha256": "2b3da76c4eeae867b42058b7e49c4583a1d936c25c0b71d44e81e6e7ef9c25c1",
+    "en": "Town",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_oodori_off",
+    "source_sha256": "2b747f37106c2004f15268b2709a2623b0733905d4102d97129677ceaa689bd0",
+    "en": "Main Street",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_save_on",
+    "source_sha256": "bbbbf914e9f46d56fbe1abf85b06190c2d9005f7827ba237008cffce04c589e4",
+    "en": "Save",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_jinja_off",
+    "source_sha256": "4362bf3370d0ab7bd9f83b9819589b6f973ac890df0bd268f6518b017096297c",
+    "en": "Shrine",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:skip_auto_kyouseiskip",
+    "source_sha256": "b591c910786784f09b487d9659fb96cfed2ddb49264fdf5aba77c8d0b7366c53",
+    "en": "» SKIP ALL",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_save_off",
+    "source_sha256": "e2cf238c1c0cc30008cab09c65a5023dfe1d848819ea2e2e2d6a5a52d5dfd4e6",
+    "en": "Save",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_title_off",
+    "source_sha256": "01c3b79a842186bb8bfd5b49650799428a27fe1445d14d617ec4aca7a1c78d18",
+    "en": "Title",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_kouen_on",
+    "source_sha256": "4c7c4f336e852c9527f31148437c07119d4cadf25645e48d781f311ba77858dd",
+    "en": "Park",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_oodori_on",
+    "source_sha256": "a0eacc2b7b4b376cd1dc7a03fc0a7901578cfe342c0e0a7240a2e298532d363e",
+    "en": "Main Street",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_shishiku_on",
+    "source_sha256": "e36c08a53d9e660357f64213e542a97495125fca489943a03598cc0db25a7925",
+    "en": "Shishiku",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_UI_map_yazirushi_l",
+    "source_sha256": "64719f63f23232e976a677400cb2c7491ea16bad516fbaa7956e9291978c46a5",
+    "en": "School",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_title_on",
+    "source_sha256": "05924ecd047e9831afbda456b1a52f21b4b469a2f21e009c0071e092f81fb95c",
+    "en": "Title",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_month_6june",
+    "source_sha256": "e8c954804508e1a02d24c29d99296c1c02bc6d9710f037307ad93c4185ccec69",
+    "en": "June",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_settei_off",
+    "source_sha256": "42db3c6b5632b3d732de92fe6a8adece990c7dbc15063abbe47820508109c1e2",
+    "en": "Options",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_okujo_off",
+    "source_sha256": "f32da3747fce987cd0b1623fa7bc7c55029c54d51236fab20b74a0a3e26dbd02",
+    "en": "Rooftop",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_okujo_on",
+    "source_sha256": "a3b3ef2c9a15dd6200b876130e43980e9696d844b4cbf237806d6b6bfee88193",
+    "en": "Rooftop",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_playexit_on",
+    "source_sha256": "4de139cca00d754fcb355af97d30e97a2801a13f8e063607425e53df59c27556",
+    "en": "End Replay",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_conbini_off",
+    "source_sha256": "4960f27a7c2e5fbd8e30697eb1f78a15b19b565d18724e1987e140aaabcb8f2b",
+    "en": "Store",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_kyoushitsu_off",
+    "source_sha256": "e1e9eaef78ea30667d72590e73d280cb13a119d5bdd734cfc08a1024fb4a67f1",
+    "en": "Classroom",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_eki_on",
+    "source_sha256": "03b71162b5608e05618f628f086a1adb0cabcea048bbd337722364dd34ae6cf8",
+    "en": "Station",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_jinja_on",
+    "source_sha256": "fc07de3ebc64f2ec839e3ca8bc273c23d6591e1d7b442fa6bb36087f2079c422",
+    "en": "Shrine",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_kouen_off",
+    "source_sha256": "680782ee50c9e12e7d94e375a32e1d83c6d9548d93c45e1ae6a5deabf1155a5c",
+    "en": "Park",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_ground_off",
+    "source_sha256": "aaed51dbbd512587da6e9ca6f569c7b629178ff853c3f9f38bc3c0c4e5f9d3cd",
+    "en": "Athletic Field",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_roka_off",
+    "source_sha256": "a5d8901e3963838850c3005bbc1806f8fb8eefaee54c81d665de386c6b03bc18",
+    "en": "Hallway",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_komon_on",
+    "source_sha256": "7ac0e6b199b70133b4a8838cd8b82110cbc7a5b09ebb8375a4edf3cadcd0ec97",
+    "en": "Main Gate",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_settei_on",
+    "source_sha256": "844b382fe27c29e23f38a5ca77800ae7673a867dcff132c6d26ca809e292d433",
+    "en": "Options",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_optinon_sinario_on",
+    "source_sha256": "74a106093072789324f4f3e731fb319da55848152c46fce59a078af17673cfe3",
+    "en": "Replay",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_load_off",
+    "source_sha256": "97007e6321481d08e20a436ccdc287534de6d7754436499551ccdd27fccd5d8c",
+    "en": "Load",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_roka_on",
+    "source_sha256": "58f43d10701d7545707cce22c56aea943455e7e1c890a27e4fd622a16ea40b70",
+    "en": "Hallway",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_bg",
+    "source_sha256": "feaa9bccd0bed0ad250396f4212a48eff88758f3de24068af94f5117a784cfef",
+    "en": "City Map",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_month_7july",
+    "source_sha256": "191f9495ca343171235c0fbf20109398a87f1552bc137fd01b1b704094f08edb",
+    "en": "July",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_taiikukan_on",
+    "source_sha256": "22e864258428e85812ad27b082d8390280e6bc90c3d2177741c511917abab322",
+    "en": "Gym",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_kyoushitsu_on",
+    "source_sha256": "3798dadc993ee3b001a2bcd715e768ae6440d17cd75ccb216ba84cd77d1a7f94",
+    "en": "Classroom",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_bg",
+    "source_sha256": "95bdf2eea9dba44a318d15447a725bb6b9a0bb6bc6bd0443ab77336b1a076421",
+    "en": "Shishiku Academy",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_optinon_sinario_off",
+    "source_sha256": "013429c7bef4a8c884660d963d97d52bfe5db7eea4267a8de8f62ddc40e43ac5",
+    "en": "Replay",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:skip_auto_kidokuskip",
+    "source_sha256": "dec7d42ac4109b0736b20161315907b32ecd169fd1f552b612ace821b895a2a1",
+    "en": "» SKIP READ",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_shishiku_off",
+    "source_sha256": "f8407f6695dda64ef466a426213fdeeb65ecd82979857cbe60b66338ee59c9d1",
+    "en": "Shishiku",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_load_on",
+    "source_sha256": "252721ed952b2224f7089ab51377f7c33769e06b3025c16ed35361a1248c16a7",
+    "en": "Load",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_month_5may",
+    "source_sha256": "95b742aa08d9a48ae017880754a31bb217eb61f67d75db16dc13e79b2f9afdac",
+    "en": "May",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_shotengai_on",
+    "source_sha256": "3234954f65c43032e91aa76fe3a28bb27a69392ecc907d4c6a9a0cfb12c43ba2",
+    "en": "Shopping St.",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_komon_off",
+    "source_sha256": "7e574f9cb5e13d85429cd65ca4e4c8142ae09de959da9f17350779113ef93482",
+    "en": "Main Gate",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_month_4april",
+    "source_sha256": "e2ba700f97193d234884f6ae3fab90f6a3132906ff7f9f0d573e5f9504766a3e",
+    "en": "April",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_kasenjiki_off",
+    "source_sha256": "8b1aaab030998f395f540b67d05f9582ec25ad2265bddd6049480ba1323d2d9b",
+    "en": "Riverbank",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_conbini_on",
+    "source_sha256": "b014b73f07695b0c6afc2242180f825f754852fcc77faca5962f686ee814cd2d",
+    "en": "Store",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_ground_on",
+    "source_sha256": "a55e86ee21b62490abc847b449518411394feee989ba90ddf309ceedfec8e9d9",
+    "en": "Athletic Field",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_iriguti_off",
+    "source_sha256": "aa498199d68c050bfad3c51baadd630b2f86e383fcaf4999ecd1fda6dc55454a",
+    "en": "Entrance",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_school_fukidashi_taiikukan_off",
+    "source_sha256": "64eb24d2b76e6141117b9d4fcf0d78402f05d5c960f662cdce4348893b6bf19c",
+    "en": "Gym",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_option_playexit_off",
+    "source_sha256": "d2749d17d874147860f91b6c3b133f1e8feae7c74caf8037effb308161c98434",
+    "en": "End Replay",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_kasenjiki_on",
+    "source_sha256": "531aad9d6bbfa2d1d6caf58768f55e9ef8743f49f9bbcb9a4b7dba791ea037e5",
+    "en": "Riverbank",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_BG_kihonsousa",
+    "source_sha256": "c437d515b3745bb49f8420bb0ce7d2150b6e71a99ec7df9aea7263ad6ee3a89b",
+    "en": "Controls",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_backlog_setsumei",
+    "source_sha256": "b64b3ff82a8903d4d3fde1e4fcd23bf4c78960ca2d0f4bc99ae879ef3c462c81",
+    "en": "✚  Select       ○  Play Voice       ×  Back       △  Rewind",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_eki_off",
+    "source_sha256": "07cbb195cf8db8cf0a41b6450a14f5401c5da0e2520e4ad910f6059728c68b21",
+    "en": "Station",
+    "stage": "draft"
+  },
+  {
+    "id": "adv:kbo2_map_town_fukidashi_shotengai_off",
+    "source_sha256": "15c0439329d5db802ce63d712f40ca4eea08d01ae678d6356f3c3067c0871f9d",
+    "en": "Shopping St.",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:0",
+    "source_sha256": "3feb87606cf40100a4b755d572d8738f8bbe02ea855b12e632c55714d0be3b77",
+    "en": "Time left (seconds)",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:1",
+    "source_sha256": "ff7da8bd23d1d0a400ea99b2177a16c5ab7cd4b5443ba5146b1b020c9769f8d3",
+    "en": "Select / OK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:2",
+    "source_sha256": "18bf2a47b09657c66c2ffc5af4849778601abf5f860f6d0ac5e1446c39e23c33",
+    "en": "COLD",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:3",
+    "source_sha256": "f7f7838477491b6d6353a6f7535f04c5ea53eff2b09d3709f17439706a671ea9",
+    "en": "COLD highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:4",
+    "source_sha256": "e0c3c22d1f5c57dec58bd7c2ac1662ee28f00964808d71c5f587a4c5447ace38",
+    "en": "COLD",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:8",
+    "source_sha256": "64f9d8f0c4893b60603c38de7a2c654d9f9516c5d64b26cde45068f4478c2efa",
+    "en": "MOCK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:9",
+    "source_sha256": "4faa0ce7c2107c12b0bdd3b964787a02f874ff1af48042ab73598baec5359976",
+    "en": "MOCK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:10",
+    "source_sha256": "abfee2c0b50e2778e936ddbfc44b5ffacc13e8e96bbd49d349478e5cf869bfa0",
+    "en": "MOCK highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:15",
+    "source_sha256": "670762edbafb7e3c2af371b45343185677c00050deb5fcdc99bfb6aea9205fe2",
+    "en": "RAGE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:16",
+    "source_sha256": "c14b347f9a37a36ef08bef460bd900d1e21188d27a3c3d951fd7c41ef02a6e78",
+    "en": "RAGE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:19",
+    "source_sha256": "e306e5331fb48f9ec6c10d421936a839e3232cee4de2c622be4d79862ed041fb",
+    "en": "RAGE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:20",
+    "source_sha256": "09de6444b2747d9ead3829896afdc5570d54a29a85601e290e372c5a479dca7c",
+    "en": "LOVE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:21",
+    "source_sha256": "2c2593440fb3fcb1e387988061097c84f7e88d84f7239affe01a67eb2b6f2a37",
+    "en": "LOVE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:22",
+    "source_sha256": "d40f5b2e778c50ec410e16db5651888f712c636e73202215c55a82aa724cac4f",
+    "en": "LOVE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:23",
+    "source_sha256": "377e7624bc2b755ac6ed08d55b45668d3f1ce54115ec9dc7c8286955e5f29af4",
+    "en": "LOVE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:25",
+    "source_sha256": "4f054d87030c4c32b52aef0e7975e8a5eaf2f10b45e1e33c2410fe9e96af92c3",
+    "en": "SKILL",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:26",
+    "source_sha256": "af82cdea478112b45ae2cfdd0891048e445fd9e6c3b1ca5332a7294a8d969b50",
+    "en": "SKILL",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:29",
+    "source_sha256": "62e4523dd8db9c938a2d2ee7396a99994902425344038cd7fb1a3f638c928257",
+    "en": "SKILL highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:30",
+    "source_sha256": "740107fba07b141a433316c6812b4ca77b0a8c14d0a3710f4b483a23bd534925",
+    "en": "SKILL highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:34",
+    "source_sha256": "8ee052157ed3b26c5427dcd0182217334a2aee44a4082eb940ede225ecf8e8e2",
+    "en": "Hit label suffix hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:35",
+    "source_sha256": "7f65eb75f709c9b95ce40636dfb50087f3d25ee419ddd1d557809af17c01b118",
+    "en": "Hit label suffix hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:36",
+    "source_sha256": "f11bf0c874b8a6eb59961f366219d9eb566b7ab11487008548ab2a6a975cd240",
+    "en": "Hit label suffix hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:37",
+    "source_sha256": "0461437ca78312c5dca54934dfb782894d7d628000147281b05cb5230f4e300a",
+    "en": "Hit label suffix hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:38",
+    "source_sha256": "41ab050d9644f2d7e56a194ce6af845203f869ff88a5319c3e7c07962b81b680",
+    "en": "COLD",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:39",
+    "source_sha256": "5a2a0216a4554b4eff84de6bc3f1aa7fb82522d7b03ba6cc788dc4c21cb995d3",
+    "en": "COLD",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:40",
+    "source_sha256": "040568bf10179d47fb95928913aa852404da79b2ff7e89ed9f636e427330304e",
+    "en": "MOCK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:41",
+    "source_sha256": "64d891572b44d727a43e349693025780dfa289d11fe830c738c3ca0fca688291",
+    "en": "MOCK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:42",
+    "source_sha256": "e4e0d017b7840e27acc89e2662630a8b247e6f931a98992fa02a4247d8a36242",
+    "en": "RAGE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:43",
+    "source_sha256": "feca249cd6ba5115b58ce2b891abb57cc25b2532a180e00c9078bda7cf08a321",
+    "en": "RAGE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:44",
+    "source_sha256": "403f3690ac7ca603201e030f69130c219c023227c9e48879dad0c8bfc8d57557",
+    "en": "LOVE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:45",
+    "source_sha256": "61e8fb77c9facfd538fe91a24766f888c8b5250cb9420dfcf78d92ec64bf3344",
+    "en": "LOVE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:46",
+    "source_sha256": "c839389db2c992bf591897b651a2cdcc00cbd39962b38e811c9652aa19481320",
+    "en": "SKILL",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:47",
+    "source_sha256": "132622a76944e21b0f4a98cad6f544c9f22fa57982f06b8a1204420831ca8fdc",
+    "en": "SKILL",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:48",
+    "source_sha256": "3af230b90354012ca97b09afbb716a006d7a221580ade7ebc0f61b86c0cd646b",
+    "en": "HIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:49",
+    "source_sha256": "d46de64797767f73f75d5658b853a8aee365931024e20e27fee7333c14eb670f",
+    "en": "SPIRIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:50",
+    "source_sha256": "d0af2ff2f9bee678c021eeb98f071407a3a0ceed04622c26296f882b3bffe0fa",
+    "en": "SPIRIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:51",
+    "source_sha256": "9634a97bf95859f1304517bfa6549d328aa0a978a5a3da4bb71a928f1a270614",
+    "en": "GUTS",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:52",
+    "source_sha256": "bc53560b6b6cbc194727590a030219a751a21ce55c13bb916001fd7712f94267",
+    "en": "GUTS",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:53",
+    "source_sha256": "4a0d1faef6cd1c43bddc99f7194296c055a1c56195316ab5592363e28127b591",
+    "en": "SMILE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:54",
+    "source_sha256": "dd4aa59e4b3bcb7744a146ef5a4b8b640be0172d45b0466adb07b308d2cd4317",
+    "en": "SMILE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:55",
+    "source_sha256": "595df90d042bf86609aae5c7e569de9b846534b3710274484b89be1444092265",
+    "en": "AWAKEN",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:56",
+    "source_sha256": "aaf3718486b7d6d4475a476836b8f4864050cf036714bcf97c1ff93b44d596ae",
+    "en": "AWAKEN",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:57",
+    "source_sha256": "5159983cab8bd8d72163a573b602ff6a7b7c4aa78f2c6f2654908240dc8462e6",
+    "en": "HIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:58",
+    "source_sha256": "532278d36f003a836134fc0c0fe61e3e6cc0e54006f0aa2427c67ec52566c926",
+    "en": "Hit highlight hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:59",
+    "source_sha256": "5278c0dcf40d82ca97c034234a30be4e0ed5f1276ffeffff70d8015234ee0559",
+    "en": "Hit highlight hidden",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:60",
+    "source_sha256": "022586eb00f22b6d97b8eb1c0ab4194e697e0e95d64f61e24135885e28c1fcc3",
+    "en": "HIT highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:65",
+    "source_sha256": "d371629d17f14634d337c18f7d8ae23778d233324c3d7380df7ebe8ee958896b",
+    "en": "SPIRIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:66",
+    "source_sha256": "f71c2735ca632989717da0029f8879703349d4f10621a57e2806064ca6e05dd3",
+    "en": "SPIRIT highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:67",
+    "source_sha256": "5ef5d89794d7483bd5d0b4b34be2f3607fe59b6360ef6ba3f3cec0d8774687aa",
+    "en": "SPIRIT highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:68",
+    "source_sha256": "ad16bbdfec3129daa56cb0aaec69520cf1f8fcaecdec6fe5579f6f0f37c59a76",
+    "en": "SPIRIT highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:69",
+    "source_sha256": "9de19d66da113c82ec840c1aa25618fd13fb607ec0905ba2878749385351e70e",
+    "en": "SPIRIT",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:70",
+    "source_sha256": "26f8c2cb326c672a41d69eb7ed49eb1cb6d6026ab821e4daa954f8fe583ced6d",
+    "en": "GUTS",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:78",
+    "source_sha256": "a220fc4b7998448d7ab6e0d354efdb172c9a3e9fe285176fd98db9c75e3ac5cb",
+    "en": "GUTS highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:79",
+    "source_sha256": "f9b5b390a7c04cd410483fbf4f611fb9decd695cca1f3863b84d4d6af397d739",
+    "en": "GUTS",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:80",
+    "source_sha256": "cc8c8c52333c2dfdc083722b2b669e90e0d67bf3e61bcf2d8ad924d286b89f40",
+    "en": "SMILE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:81",
+    "source_sha256": "148a2a1013c2a67b30cfa876b5301223f3606e9dac6e3f3b0b7024bc92d34e87",
+    "en": "SMILE",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:83",
+    "source_sha256": "69eea8cf5c6a6a64a3b9663a2b866b7ed6ed001029bb1f0ec015249c14d2a8c8",
+    "en": "SMILE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:84",
+    "source_sha256": "1cecb7efc60872db1c2fadca569f2a93ebd3f909a760f527f8bafbb49de98a53",
+    "en": "SMILE highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:87",
+    "source_sha256": "bf30c781b5d6e054d61b105cfd01f9885caf4011b750d2825b2585dacf3b27fc",
+    "en": "AWAKEN",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:88",
+    "source_sha256": "1e5f5e68dfe4711b15cffbb1d5172644dac220461f6f76f2b2830d32bbf90503",
+    "en": "AWAKEN",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:89",
+    "source_sha256": "517de75e3c42fbd45baeaeb264ee7da83ad8b63ceaaae8ac5afb075e753fc685",
+    "en": "AWAKEN highlight",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:174:90",
+    "source_sha256": "784906421b71c86f2c5aa4c1e103b91ed1d375afded09ed3208e298431c491b6",
+    "en": "AWAKEN",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:0",
+    "source_sha256": "4d86f69fb957001ff000b7d2f60e2a29e0a1ad4b343493b5317d52790c325d73",
+    "en": "Skill",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:1",
+    "source_sha256": "edb1ed8ee43419acf95b3e2562a17a5af06a9c95a4ce1421f8398792b73c25b6",
+    "en": "Skill",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:2",
+    "source_sha256": "fdd6ee2203a0c21fa4e1f94095d91f2ce3c8c6811a8d68aa7d5eb396e42cbdbc",
+    "en": "Beat the boss!!",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:3",
+    "source_sha256": "904193fa41e9d66c9e8a9a7842c54f7cc4364e16182cf4bf522fc7d41045db46",
+    "en": "Beat them all!!",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:4",
+    "source_sha256": "466fde96935e8e96c825380dcb8c7044cbb61a9f99ac7163581d1466e0a1c4de",
+    "en": "Skill",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:5",
+    "source_sha256": "73cd3fe9aa1f20d4ed2c7c504279797bf8d54ffd6e362d0f7b862e227fee4dca",
+    "en": "Skill",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:6",
+    "source_sha256": "f242c278f362a839b538212aadc2a6a30c21b2e2a035811202cd356c0c5feac9",
+    "en": "CRACK",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:7",
+    "source_sha256": "206860d05e94d7ed3e89cb991c64114608419e4c6533d70b52e4fc02bfcf5982",
+    "en": "THUD",
+    "stage": "draft"
+  },
+  {
+    "id": "battleui:176:8",
+    "source_sha256": "4c498ce22d9ba3656bee16620e566dbe1e6bb4f46e7969d6ce62d13bb7dcb890",
+    "en": "WHAM",
+    "stage": "draft"
+  },
+  {
+    "id": "tutorial:kbo2_UI_sample_serihu_01",
+    "source_sha256": "ade0c99c16652d0e74093268d0d84518c31856c04a7d5c61f954ad22ab566eec",
+    "en": "NO MERCY",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:kbo2_UI_sample_serihu_02",
+    "source_sha256": "12d45d68d0afe71b121c10fcec4fa14966193650b9583c6c63597ed24c80ddd4",
+    "en": "BRING IT ON!",
+    "stage": "proofread"
+  },
+  {
+    "id": "tutorial:kbo2_UI_sample_serihu_03",
+    "source_sha256": "eb784059a913b6d99b61fff3719fa732cf9bbdf0e13235f1808a78b451996d9a",
+    "en": "TAKE THIS!",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_day",
+    "source_sha256": "94357e379bb27184fe929a1fe663e7c078ae0cab5de647f83f09c9b9e91270d2",
+    "en": "Day suffix hidden",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_hiru",
+    "source_sha256": "91ba31a6d30c1766c605a4adb8c1e855151d3cebfe023539435095463826fe14",
+    "en": "Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_asa",
+    "source_sha256": "35f5fe302678957f633c72b68ad8916a13c87e16b402fefe12b78483c1e9e529",
+    "en": "AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:ge-zi_otome_zidai",
+    "source_sha256": "53d47b6acede9b89f5e5d7fa34a62844602497c9484cf79b97e8ec12850a5f55",
+    "en": "Grace",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_yuu",
+    "source_sha256": "0a1aa119a14dea0cb12fc45d1fe5df6feff66b59ded71ef7ac263c8ec5d8b9ec",
+    "en": "Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:ge-zi_otoko_zisyou",
+    "source_sha256": "5d8a3a3723d85778691eb4ce37d4ae3b42d64974f50c685bb5741d9731221b2d",
+    "en": "Guts",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_month",
+    "source_sha256": "ca838853d609949a614d7b4a93d6832c427a9a1abcbdab27666f4e1384c332e1",
+    "en": "/",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:ge-zi_otome_zisyou",
+    "source_sha256": "d8a0de5da2d4b479e010b0e8210da7da5f98b6ea29ec8608511c4c310cd06139",
+    "en": "Grace",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:text_yoru",
+    "source_sha256": "009627a191c94a7af14c02b9413854a31e0dc5f483ac2c4149cb2a090f8dbe45",
+    "en": "Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "calendar:ge-zi_otoko_zidai",
+    "source_sha256": "42a6b4e4a97a4aa30ca0b839ac37705d9e693c7a444545047951dc61a77f913f",
+    "en": "Guts",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:0",
+    "source_sha256": "ec2a132543b435ed8cae7907bdc91f907553e02c620ef59b05b8afd94eba09b2",
+    "en": "Totomaru 12/5 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:1",
+    "source_sha256": "e172fb26de27f2966b7b507b50207aa35d925f4ab1cc1405a8080551b93431da",
+    "en": "Totomaru 12/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:2",
+    "source_sha256": "3f9609deb44f36c2d20111a2de665664b2e5c2a1c3a51d2b00d5510e38cdf77c",
+    "en": "Totomaru 12/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:3",
+    "source_sha256": "95299fc0a7f05e5613907bd230a8790a195c1cdbf0177a2e1b01dea45c4e2fa5",
+    "en": "Totomaru 12/16 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:4",
+    "source_sha256": "bb908bcb18f4e47e2f0e23da53535296961d404ebeb987fcdfc69ce184ca29ab",
+    "en": "Totomaru 12/18 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:5",
+    "source_sha256": "4f9bd28018654bd79c92e27a36fce80a746dbc0ed6d57f015496e9f41894caf5",
+    "en": "Totomaru 12/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:6",
+    "source_sha256": "0e7616ac47cb6dccad62358f8334121ec8a73f7819f299c51f558a47219ac6ad",
+    "en": "Totomaru 12/20 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:7",
+    "source_sha256": "cad5b3339dad80df32ec83222f23eb15a4354ee911e90bb9a432768363046ffa",
+    "en": "Totomaru 12/24 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:8",
+    "source_sha256": "f5785be5b742c455cf2f4eb4c0d5ddebf7d084bcc4dbf7d3f28608e62e9294f6",
+    "en": "Totomaru 1/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:9",
+    "source_sha256": "65e1166e065e4f0c44f1a3d2899c705d1c6d9244d03b9ad0121bfee17c7a7ba3",
+    "en": "Totomaru 1/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:10",
+    "source_sha256": "1236860b315b47649c68df89809424d644b7e7a34da8cd4a0111bcdde5c50fbe",
+    "en": "Totomaru 1/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:11",
+    "source_sha256": "62a027572719307b4fa7d52eb1466741411a5e36df10de00c13290b38ab1281e",
+    "en": "Totomaru 1/23 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:12",
+    "source_sha256": "64428ea48b3aac135a6a867acdef4ea8a118db18bcf3419a48f186a2f17f20c9",
+    "en": "Totomaru 1/24 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:13",
+    "source_sha256": "bbcefd5a32c3e98bf2d224e6e17f7b8732858d43805a4f377da527de8d519912",
+    "en": "Totomaru 2/5 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:14",
+    "source_sha256": "33702c0d9a561380d1d9f027987c6060607cc1ae4fefdde893a2c0b7e87c7aae",
+    "en": "Totomaru 2/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:15",
+    "source_sha256": "540b1f76eede12a99d0bc6bb4a92aa315f9074ae64550ae63d24e89717fac976",
+    "en": "Totomaru 2/13 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:16",
+    "source_sha256": "5ea3b88dad601f5495615d1975cee55b706bd0e3ad45318a73966e25639c55d9",
+    "en": "Totomaru 3/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:17",
+    "source_sha256": "0ee3c42e0b8f90418f1d304967f6ade9d95ad2739f20fcb21185213d3970e399",
+    "en": "Totomaru 3/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:18",
+    "source_sha256": "37bc1d95ab59602b39c4c564837338c5042207c68988f4e9b670ea192a75b9f5",
+    "en": "Totomaru Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:19",
+    "source_sha256": "eb41b3470030f0c8bb7109de542adc0448fe19e1d7c1ff25dc55be604408c4a4",
+    "en": "Totomaru Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:20",
+    "source_sha256": "ce9c8ac9b5034dc902439204597f592e3fb6b39e85ffc062bda6f102f674a3a9",
+    "en": "Totomaru Talk Jun",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:21",
+    "source_sha256": "34a46d9d8d5eebb00428e1e40a9ae0e45421acdcf07c6830919cb91d98e1d14d",
+    "en": "Totomaru Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:22",
+    "source_sha256": "92791253fd6af71119030543c569e20f581be52a4479c33cd0c45a690622f61d",
+    "en": "Totomaru Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:23",
+    "source_sha256": "ca06f6974919a8d7ce0883ef28c8361d9b9e47237e54a01fe58a8f21b7710ad2",
+    "en": "Totomaru Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:24",
+    "source_sha256": "99a1f4842b36b69fd91c15cf9463877c08d2ac0683d34ceaf7e084931f515983",
+    "en": "Totomaru Event 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:25",
+    "source_sha256": "a0e8b56f4816bc910c83203824cffcd8dd333c10b0602d8f385ddad33726785a",
+    "en": "Toto & Kon 9/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:26",
+    "source_sha256": "56896ab2a07dcbc787f00e806fc4c6ddfcee248ad67422a35e9bdce3fc4734b3",
+    "en": "Toto & Kon 9/2 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:27",
+    "source_sha256": "65ebea30f47c9e8e0e679230ac402b1b55bc471be8c8185da95254dea33d84ea",
+    "en": "Toto & Kon 9/7 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:28",
+    "source_sha256": "880e918b508fafe08839d7a339faff4f9908788fae733d41cf6486d6e2335854",
+    "en": "Toto & Kon 9/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:29",
+    "source_sha256": "6feb206c4c02ff594c65b3705b61cfa9a1c1ae232a0010edd2c8971c4233ec9a",
+    "en": "Toto & Kon 10/3 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:30",
+    "source_sha256": "1206ef7b480f938d98d1b99bf6459c11f809e5183609898b259cc1fd7cb4bc04",
+    "en": "Toto & Kon 10/4 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:31",
+    "source_sha256": "22337c6ce5eda814c3085b87a008cb3ff566f9240e20ee99ed5b6f9258e8de4c",
+    "en": "Toto & Kon 10/5 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:32",
+    "source_sha256": "42b3b9eb53f5279db2dfe630b708ff31a10ac77be67e1c29ad0c75eb2e283ebe",
+    "en": "Toto & Kon 10/6 Eve 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:33",
+    "source_sha256": "bd3053220a7424c86bede49a410745d5c219331a294db0033b2c8b7c03271dc6",
+    "en": "Toto & Kon 10/6 Eve 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:34",
+    "source_sha256": "0ba7b293fc679a39ea5b452f36dcea18757227078bb9cb675ca6c1f48aee8b8e",
+    "en": "Toto & Kon 10/6 Eve 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:35",
+    "source_sha256": "81772f49c97d9aa44fef028cafa7077af25a643adc693e49db7a942a195c82f1",
+    "en": "Toto & Kon 10/6 Eve 4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:36",
+    "source_sha256": "cd5af3c457d29291e40bae27a0d9425d1c8712412b006ea1af202a91a4ef7aca",
+    "en": "Toto & Kon 10/7 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:37",
+    "source_sha256": "316f724608aa40805bde17438f119fe644116c5ef6b00e6f4333eab7712b6f03",
+    "en": "Toto & Kon 10/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:38",
+    "source_sha256": "abc1935c29f3a3489a9e05b7effb3c55c8e4449261af824de15a9a77b4f65ee3",
+    "en": "Toto & Kon 10/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:39",
+    "source_sha256": "563ad6d250bd4f88ec436ddb92b654ef5af93744b001935e3fe72c430a4f3219",
+    "en": "Toto & Kon 10/24 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:40",
+    "source_sha256": "f734ad18aca0903ac8412f0937eeae6dff222e4224a0d56cc1983245299aa60c",
+    "en": "Toto & Kon 11/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:41",
+    "source_sha256": "9236c769c9d058fe1ce05f653401ca4c603c2cd505f6933c5a6e28f250edc5a5",
+    "en": "Toto & Kon 11/22 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:42",
+    "source_sha256": "3a16c55c3b5ab72553fce6161136ac38165d798e4fb051ac314e5de30fff427e",
+    "en": "Toto & Kon 11/23 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:43",
+    "source_sha256": "a7cc6eb712e0ef27d8731e54ee166f725dff2f9bd72bfaf3e82fcfdea78e50aa",
+    "en": "Toto & Kon 11/24 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:44",
+    "source_sha256": "9b35a63abd2f71133816447883770826ad0996867a354db871b13aba9d90f540",
+    "en": "Toto & Kon 11/25 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:45",
+    "source_sha256": "7361b8183622fe6b1f7d701e54754b168520e8c8de170ec549cbf06cfb8e09ed",
+    "en": "Toto & Kon 11/27 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:46",
+    "source_sha256": "80b80cc7b1a8201b89b7bb8059f604fed9d12a69ce17bdcdf130c28e7a4ca841",
+    "en": "Toto & Kon 12/11 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:47",
+    "source_sha256": "6bcc27b8aa0df2f95df2b84fc3187f1a6756aaadaf3a5282a9b1c039caf2d2b3",
+    "en": "Toto & Kon 12/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:48",
+    "source_sha256": "40bef77e9940ef28d15429f28432e668975dbc15e7e6b7d71a5d9b84f8fb77e8",
+    "en": "Toto & Kon 12/22 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:49",
+    "source_sha256": "559947a469bed02f5088363c1d6509fd3ad3736e15090c8d7898b99667195172",
+    "en": "Toto & Kon 12/24 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:50",
+    "source_sha256": "d088d325ada0d8427355c2f197ab76e43aea5a6c2aea5b54ceaf2e11aa101bc8",
+    "en": "Toto & Kon 1/9 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:51",
+    "source_sha256": "9d10b29db05c475519540afd3fc70260a5ac4f94fe91b9b5624b9f1656e0901f",
+    "en": "Toto & Kon 1/9 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:52",
+    "source_sha256": "add3682110737e5a3a483eca1522e526b35b59ff3df45d86352488a86f0fb833",
+    "en": "Toto & Kon 2/14 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:53",
+    "source_sha256": "50f01f94fb7a236d4877952cfec0b1787e5af2a453cb78515f4ae3fa14f66e39",
+    "en": "Toto & Kon 3/23 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:54",
+    "source_sha256": "c002c2452256c6e261aac00c0c463cb6f6517fc2a0678126a3fceea967088302",
+    "en": "Konparu 12/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:55",
+    "source_sha256": "4b0ecd30df02babd268b1eb970b0bc1cb002aaa91164572aa0fe0aa693728be6",
+    "en": "Konparu 12/4 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:56",
+    "source_sha256": "81d305711d4d5edb652af7d1e1d0ff148a672af4729847caa634b589fecffc6c",
+    "en": "Konparu 12/10 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:57",
+    "source_sha256": "4d7f561fb06afbe7a8f20feefd7b0f7c5c60b28a2c9d4c90392919e1a20f28f9",
+    "en": "Konparu 12/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:58",
+    "source_sha256": "3dead72bd74b01e7adc369db0c2ba6cdcc3371d609e352a47d0e54623b9e8382",
+    "en": "Konparu 12/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:59",
+    "source_sha256": "3c59a7eb0443e3955086de27b2fadaf2746a5d16769c5033724eb04b9be9f3da",
+    "en": "Konparu 12/25 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:60",
+    "source_sha256": "79b01dccc387cfe5b9dda225d14a17f8113c1b9d300134d66c3b4574bd9cf641",
+    "en": "Konparu 1/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:61",
+    "source_sha256": "df21badcd5350d7839178c267652074ae2a893f5246a4fa588f41e9af0d1af29",
+    "en": "Konparu 1/4 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:62",
+    "source_sha256": "9620e374ba02d56002820cff88a5397e136e0a3718b2f6320c420966e3f81c5e",
+    "en": "Konparu 1/4 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:63",
+    "source_sha256": "3b2075f0fefe2b0c434aa861a6bc68bcaed9bd8ae6a30c36a46b489200584bcc",
+    "en": "Konparu 1/5 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:64",
+    "source_sha256": "106960b26df38144fbc2822d66408ae9f745b1cf603fd85704aa7b5790d4b394",
+    "en": "Konparu 1/5 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:65",
+    "source_sha256": "af910e775ffaf338fb1f3cd59425c33a5740e12ba50258d1563f8ad4602146e7",
+    "en": "Konparu 1/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:66",
+    "source_sha256": "b0122d1217d2eb16336e049912758498a6ff4ed57cc9b927262286ac8903bdc7",
+    "en": "Konparu 1/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:67",
+    "source_sha256": "c9adfcdb0457f7e5a983e9f823fcb07ce4af3a387ba7ddb95d52e52adc637561",
+    "en": "Konparu 2/14 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:68",
+    "source_sha256": "1c2ba8a14dc1878a1f732ff783ebe2b0373361c3f5f464a00ee1655a3e6d65f4",
+    "en": "Konparu 3/25 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:69",
+    "source_sha256": "c38cb4fefb0caba7b8a870e0eefe7c45df29024cc68d8f3ec4fed20c79e2ae8a",
+    "en": "Konparu Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:70",
+    "source_sha256": "77dc1b595c86004a82e99bda6db3cdf30f963b47e16234e41b7f4e5c0933044e",
+    "en": "Konparu Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:71",
+    "source_sha256": "73ce7522f7b9903a359db31fb69348854ccb3f484e7b78097905228bf009b077",
+    "en": "Konparu Talk Jun",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:72",
+    "source_sha256": "7d586ac9aa31621de97cea319a1fa3e857c0f4c1a3be49028ae0b167843c3504",
+    "en": "Konparu Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:73",
+    "source_sha256": "15e90aa5d9425de8f5e463fc36f73cd843d07352b06e53fd3d16320b8d974247",
+    "en": "Konparu Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:74",
+    "source_sha256": "0264c7c18f96622c8de41b998e2223453c2e5e35089e5bdcc9a2a8404a6be0a5",
+    "en": "Konparu Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:75",
+    "source_sha256": "9cad18eaa6125b579596f953947dcc7065ca0983328112bde1a40107e21c0044",
+    "en": "Konparu Event 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:76",
+    "source_sha256": "49182a588ac26d653746729b05390ba861d4df3f92fd922dbac0e2cc047a0f24",
+    "en": "Kira 12/2 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:77",
+    "source_sha256": "d141a32385f5fe8a0761d4a35cc353a8c7cb2d26937aeaaadae13dd8cc85bec6",
+    "en": "Kira 12/6 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:78",
+    "source_sha256": "7ecafe39a4ae51dea81ad7066fce228a62af5aa91862e09d582e21fa24315f15",
+    "en": "Kira 12/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:79",
+    "source_sha256": "022bdc766fce201d331d52d937245ed1dcfe56ffa6f504e43ef442c201138d50",
+    "en": "Kira 12/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:80",
+    "source_sha256": "e1ef2a2ecaf93060b1e5064f5cb3a6fa99cabc9f7246c9d175ccc2115a35c338",
+    "en": "Kira 12/11 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:81",
+    "source_sha256": "3b8b48a81426db823a3f9133bfae664901316bc7f8a5372ffd251a86f5d6c74b",
+    "en": "Kira 12/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:82",
+    "source_sha256": "e1c6d3c3a75221aedc717209162c0c263553073373074cea50db4391899e92ad",
+    "en": "Kira 12/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:83",
+    "source_sha256": "1af6d94dede992c7877ea35b06e80dd8f65a4fd4321b87001b5b9622db156e05",
+    "en": "Kira 12/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:84",
+    "source_sha256": "43b15d7c3faf7694bd6f8cc9ebded4c3b7e053e8236404d1a96af9bb392437f6",
+    "en": "Kira 12/24 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:85",
+    "source_sha256": "bdc5c0da15b256e719aace2e6e91e302aa9677114f89381fe8b01efe28a742e9",
+    "en": "Kira 1/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:86",
+    "source_sha256": "df35a87390a604ecc260ec41c4000371a67396aef023c7e55776d520e23ac1db",
+    "en": "Kira 1/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:87",
+    "source_sha256": "d2372b5bb3923d5a9857b1ec988f6fb5cac63081512a4e4dc2b46bb3c65188e0",
+    "en": "Kira 2/4 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:88",
+    "source_sha256": "349267309d9b0babe736758f3a2d402cef492e234ff52c04b12c32cfdfdebc8b",
+    "en": "Kira 2/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:89",
+    "source_sha256": "8c4346c72c2a024a2c109fc3d1b38157b8874fa43130e6699f683a60bf99b5b0",
+    "en": "Kira 2/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:90",
+    "source_sha256": "749f37b4e6f6ae16e7e03f59f0b2c442a9deac58e51a5861300ff97828ce2883",
+    "en": "Kira 2/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:91",
+    "source_sha256": "99cfea3578eb584844f054a80c3aad41117c0d691c9b3cc49c97775919cc7be0",
+    "en": "Kira 2/18 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:92",
+    "source_sha256": "42742af9c980e424d9bbe8cbb1f73f5f1e656ee3f9ab77c520dfe7b09e1c9f9f",
+    "en": "Kira 3/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:93",
+    "source_sha256": "4bc09416909e281d52aa36b7061d56a3cfbd86ddf247542925152972265fd310",
+    "en": "Kira 3/3 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:94",
+    "source_sha256": "0d23f37b767ce7baed9c4b13edc9b979632b22c4b2d17e3c4dc86e772affbee1",
+    "en": "Kira 3/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:95",
+    "source_sha256": "fe19e9c4541d5501b44bd591f8e32145a67dde3684a0aa2664b2bdccd35901be",
+    "en": "Kira Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:96",
+    "source_sha256": "9681f4a597d4a1bc1549586a935d25dec4fabc4e5ec7f226cb3fc44ecc9c2e93",
+    "en": "Kira Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:97",
+    "source_sha256": "0d45cfd922adb3090c5f9c0df779aab0450c348090efbf052e2cf6d92d4c1543",
+    "en": "Kira Talk Jun",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:98",
+    "source_sha256": "f408b027612b06363d043219b3be111083bfa901e5d2df415d58030b43823643",
+    "en": "Kira Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:99",
+    "source_sha256": "afdaf2026d040faeb9dc611a47d98bef7e78becc079dbf3d728afd001ccd4a3f",
+    "en": "Kira Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:100",
+    "source_sha256": "a2088267700be349e7de7cea20ddf5e49a1a66133e52ed368d7d68b1bce876f6",
+    "en": "Kira Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:101",
+    "source_sha256": "b387f27b14724fd68c4ec4e08a0c5d8a3410f36d53146194769d1f4b28486af0",
+    "en": "Kira & Mira 9/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:102",
+    "source_sha256": "9dea19652df8f1b5d207b0999fd29f13c1a1977ccf190eaa7ce1055542d4dc36",
+    "en": "Kira & Mira 9/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:103",
+    "source_sha256": "cc5fe7b366d68c783f148f0c6667b1236c53a3c59868eff84e08574073ad7134",
+    "en": "Kira & Mira 9/9 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:104",
+    "source_sha256": "a83cef1ede4006c0aa2c783fc3955d0e16e93e96789a7d365c893c74ba071183",
+    "en": "Kira & Mira 9/11 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:105",
+    "source_sha256": "4b5c987a50dc5100da8bb159d8dff53215f3b6f89dbeb743706a393afa5eb8c0",
+    "en": "Kira & Mira 9/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:106",
+    "source_sha256": "6a564931b71d1dde9df3f68a6d53b5fe12ff0247ae90d11bfed08d9e17ab2845",
+    "en": "Kira & Mira 10/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:107",
+    "source_sha256": "bc29cfa07650ab451bfc8268bc9e77b4d71f0d7ceded0da661d3d0159c394cd8",
+    "en": "Kira & Mira 10/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:108",
+    "source_sha256": "bed181901fcb2337787e755c07d73a4b7b25c4a32aa7a29ce93e786b42f7e08f",
+    "en": "Kira & Mira 10/14 AM 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:109",
+    "source_sha256": "d76c7b9545fbffb6101871622ba173666c935fa5a6b41dfece57323d73b11577",
+    "en": "Kira & Mira 10/14 AM 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:110",
+    "source_sha256": "2dff53dc6f5cd047f33a166182b5d654cc8b71fc2428d151d500ca0f4f4dc0aa",
+    "en": "Kira & Mira 10/14 AM 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:111",
+    "source_sha256": "e8930fb50995cc52e7b97fb8b749342427d86bceac4802268870b7330d6e9b4a",
+    "en": "Kira & Mira 10/14 AM 4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:112",
+    "source_sha256": "a30b7eaa8f7cbb43afbd06d89f619743340ccb0b1ecb8ef3c5f0021264811e78",
+    "en": "Kira & Mira 10/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:113",
+    "source_sha256": "e4b870f45bcb1641883390b1a7575ab644f7bc823b3ba2d1807dd9fecc04b300",
+    "en": "Kira & Mira 10/20 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:114",
+    "source_sha256": "454a3f405c85e8ddd71c2d127846711b7c283d3e34b1f579496276c0db37f769",
+    "en": "Kira & Mira 11/7 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:115",
+    "source_sha256": "eddd6414c1b855895ac09478d2a32f5caeaa85ec03d83be3cf6573fc2ad02db1",
+    "en": "Kira & Mira 11/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:116",
+    "source_sha256": "a4b140a3ee588e7f938ba0bb27d35fb761d89d5cdbe76ad9ba8e78cef0d0fe1a",
+    "en": "Kira & Mira 11/11 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:117",
+    "source_sha256": "86a3fdf4d2387dc47b62af2ed47cf3809588557734db540ee0a6ebfc8bf02b14",
+    "en": "Kira & Mira 11/22 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:118",
+    "source_sha256": "9f44f919929222252e1775545797aaba9b44fe079213ce36205647c88cc1b564",
+    "en": "Kira & Mira 11/27 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:119",
+    "source_sha256": "0c3c63d91b3f02d26988eb24262b0164f63f33cc9c47e6e55c898f548bbd1984",
+    "en": "Kira & Mira 11/29 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:120",
+    "source_sha256": "d49be4cff5db9ecc5cac3319b70ac8cc488f4a0aac8a401b7a9eab364f4a4950",
+    "en": "Kira & Mira 12/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:121",
+    "source_sha256": "418c3e19b600bba2fba870b6df06d91c3a859d33c967def6919beb5e6b79756e",
+    "en": "Kira & Mira 12/4 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:122",
+    "source_sha256": "25eea9a955db6c64d50dbafe73009d7ce78cb03c964b9b3de0f7445755281e10",
+    "en": "Kira & Mira 12/7 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:123",
+    "source_sha256": "f0dab6f01fb882b0c84b3432968e02e21dcc79d6ff287e5a5690ea814c44f335",
+    "en": "Kira & Mira 12/17 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:124",
+    "source_sha256": "dad52eafea18227345d59a4f800d1f8df04de153f9a86f766b7c817858cd666f",
+    "en": "Kira & Mira 12/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:125",
+    "source_sha256": "c4b8e61cef46daa87b06fee8d8fb38f9ae57e3d42a4fa2b3e7146f85dd3beb9f",
+    "en": "Kira & Mira 12/20 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:126",
+    "source_sha256": "1646d5ca9770d66e2eaf37d3a04cc4c0afc964ae06802e6cee472a8faa3e36b7",
+    "en": "Kira & Mira 12/22 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:127",
+    "source_sha256": "553578b108d2a060b4ee0240e2a3d852fafbf01f572b225de25ab9b9c791f6a0",
+    "en": "Kira & Mira 12/24 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:128",
+    "source_sha256": "7d92546dd39edc651a97a9b4ad349fe48b20edad9c687e7d51a3a59e4638c9df",
+    "en": "Kira & Mira 1/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:129",
+    "source_sha256": "399c150f873ff951cfd0a582f333e00251d2ac89f7c40a7ce0942253c00110d9",
+    "en": "Kira & Mira 1/9 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:130",
+    "source_sha256": "2df88f3e979d57b6abbea3294bb950c64f2e70cef012ad96cf0fc64f92a611ea",
+    "en": "Kira & Mira 1/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:131",
+    "source_sha256": "e3bae46109989c4071e05abc57ffa1129069d20ac4f3bcc232613aae6cf91168",
+    "en": "Kira & Mira 1/29 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:132",
+    "source_sha256": "8406efb65c78e30ee00a4f39de6feaf2dafda157cf36b8eefde2f0d7d691bd2a",
+    "en": "Kira & Mira 1/30 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:133",
+    "source_sha256": "7936e2946a5b925981b36a99b82ea04e379c1af0d31185e10575a1eb129f5760",
+    "en": "Kira & Mira 2/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:134",
+    "source_sha256": "361f34c1a2f636303ea13446d0c18a40a1b5030843826181e8b4601b192f618d",
+    "en": "Kira & Mira 2/4 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:135",
+    "source_sha256": "cb780ffe570f74b1a69aadff22cd3c1007cad5a8795ca4b6a116518cee2dc902",
+    "en": "Kira & Mira 2/13 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:136",
+    "source_sha256": "5aec5bb56953196c8abaaa4c6cdffeddce5e000709d686454cd7e34ef6473671",
+    "en": "Kira & Mira 2/16 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:137",
+    "source_sha256": "3d72e7813e66ddae04b6bbea4f283f58cf5b927cbd875d767aa91d20e674f1b8",
+    "en": "Kira & Mira 2/19 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:138",
+    "source_sha256": "4e14c7d1bfa322cc66afa2aa689c8fc9aab49ea9c93245463291be06bb6a629c",
+    "en": "Kira & Mira 2/23 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:139",
+    "source_sha256": "dd61736657abd7114a9344989ddd5a6fec4e2e480a638a813feba71d353c1ef5",
+    "en": "Kira & Mira 2/23 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:140",
+    "source_sha256": "77b6d9baf5734a3cf26275e51054cebb7f068a892570c9d81d13bb916feebe36",
+    "en": "Kira & Mira 2/26 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:141",
+    "source_sha256": "d83776fc97b036945b58395fbaa6e9fd76469341b272d14256335f21ec56410e",
+    "en": "Kira & Mira 3/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:142",
+    "source_sha256": "4948be45e62d95cfa01487aaf06139737347f5847a59ce511cc89b9e7ed167e9",
+    "en": "Mirako 12/2 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:143",
+    "source_sha256": "77ad7de3571e606938902b07183f194103579fd354ed19c1402f3e2c43fa40be",
+    "en": "Mirako 12/4 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:144",
+    "source_sha256": "968653adcee92ab3ce75578e3ec8cdbd73f919c672f3eaee790dcb735b374c0c",
+    "en": "Mirako 12/11 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:145",
+    "source_sha256": "6862bef1485d3073622c299fa542604bc87d448d95d1fb66174f42508c681f1e",
+    "en": "Mirako 12/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:146",
+    "source_sha256": "3b8db5651f75c0f602fa186a80fbc87897fba8184b65bfdf5b714d6b3cf5b795",
+    "en": "Mirako 12/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:147",
+    "source_sha256": "f7d163fcc0d2ba8e6f459b9b4247744c3e84adbeb5891264ce1746b79219e4f7",
+    "en": "Mirako 12/17 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:148",
+    "source_sha256": "5af6fb638f3f49448a337bf60a0bee207d8d661fbec20c58b026365e9d4a61d7",
+    "en": "Mirako 12/20 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:149",
+    "source_sha256": "1e049bd1d2ba617cf1a948001f450475010e981058039af3492664e7d0f9544b",
+    "en": "Mirako 12/25 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:150",
+    "source_sha256": "2d12af8c3bd1bebe7ff6a17209edff7c72c153566fcfa89c7a3795c9c485e932",
+    "en": "Mirako 1/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:151",
+    "source_sha256": "fff68082e18b49a463e45804bfe24cc27878f2cf4045b642130940ee3a54db22",
+    "en": "Mirako 1/12 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:152",
+    "source_sha256": "6c88401e6816531b0951dad9e239cb7c79dc85bbef3af318499c0ef944919a76",
+    "en": "Mirako 1/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:153",
+    "source_sha256": "3e7054c523635a45921a0879e6e80d56c40f62c0caabc4e725a1c5dd8c8b5622",
+    "en": "Mirako 1/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:154",
+    "source_sha256": "63f8992276c386f2d2839f20813d21a4961635ed33735bfc1058be807e527025",
+    "en": "Mirako 1/19 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:155",
+    "source_sha256": "29c34f0837bea635d94ea42ec6ab365ee059dfc32c6e12aff166cb29cf3d0826",
+    "en": "Mirako 2/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:156",
+    "source_sha256": "b5c295957248052b9e0afc13f5639ad814961c4d60f1a9f55a5f73057090021b",
+    "en": "Mirako 2/17 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:157",
+    "source_sha256": "0bd689c6f2cf7622ba376d9bc56bfa98189b619db93ea90d3ef9bf7dea4d4e91",
+    "en": "Mirako 2/17 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:158",
+    "source_sha256": "eb6ce969ddbcd042a922e044ec6e6843f54e665fe48bcb8f67b8aa20feabc3cd",
+    "en": "Mirako 2/23 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:159",
+    "source_sha256": "dd1a2b94dd831b6f1539205d017f23e6066a36c223ba266299bf36ebfc0738a9",
+    "en": "Mirako 3/5 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:160",
+    "source_sha256": "8fe0a1105039b02d7f983b380e866aef9a79e1043bde98c043fb9ac0af273703",
+    "en": "Mirako 3/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:161",
+    "source_sha256": "1d3714c111e330e864461cb214aa97bb9df586a0cc5d26f13e2715bfb83d54ed",
+    "en": "Mirako Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:162",
+    "source_sha256": "731eaa3f6692e6dccd0a68d8bfda64bc05f976bf4d7b63ed1f4b8db0cf0e05b7",
+    "en": "Mirako Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:163",
+    "source_sha256": "2d394bd0feb75942e2cffc57e1a5478efb69f507cbba5f64184d90958e2bf643",
+    "en": "Mirako Talk Jun",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:164",
+    "source_sha256": "fea6031c7d59d1da210496da9ee2547c62423cd8847585ecefdcc5d6901ed55b",
+    "en": "Mirako Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:165",
+    "source_sha256": "57d46af39c20fa05e301fc1ab5e112748424a2eaec67fc6c0197fcfb9ece4644",
+    "en": "Mirako Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:166",
+    "source_sha256": "72fa1d937c6ef6051d8c9a3ba0b4f7ab72ea493900aae5ed070a2e88ff688fb4",
+    "en": "Mirako Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:167",
+    "source_sha256": "0ff2cea8191c6b232d4f04cba9111605db91382f2e582b7754c864e22eaabf6f",
+    "en": "Houoh 12/25 Night 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:168",
+    "source_sha256": "5c3c0a210031c3cc6192d2e8d55d5911856d6ae288b75ef38a1694e3c2ebdcd2",
+    "en": "Houoh 12/25 Night 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:169",
+    "source_sha256": "f4d64c7e61fe84320964d62577ca246b0599aaf0b81cd695ff235149e223f780",
+    "en": "Houoh 12/25 Night 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:170",
+    "source_sha256": "402dfed084eb44f3036091895943c218aba85da4c74f35f4df283ab5ded95819",
+    "en": "Houoh 12/25 Night 4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:171",
+    "source_sha256": "d5c4ec422298daf96235980ae2adeb3b8e0b92e9f73d381a225a49bbafef1ec8",
+    "en": "Houoh 1/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:172",
+    "source_sha256": "6a18e2ff79721835bd8edc677af49644a726e189159597ea18efe3a74b5ccb6e",
+    "en": "Houoh 1/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:173",
+    "source_sha256": "336247082578119fa442c99a9b51ed919c1092c5c82166211a2b1c6d0a527f21",
+    "en": "Houoh 1/9 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:174",
+    "source_sha256": "02a3a8dcae04abb1edcbabd3afd5221ec2aadeb51f38bee1050cdd649583fe69",
+    "en": "Houoh 1/14 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:175",
+    "source_sha256": "52fdadb8efd8811a68c803efdcd6339703a2ba81c9e5c981bc4b5b02d03f3b97",
+    "en": "Houoh 1/14 Night 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:176",
+    "source_sha256": "b1201bf52e06b824ce1762f6dbd73f7620d7b6296e1d40040abf38664e47ff72",
+    "en": "Houoh 1/14 Night 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:177",
+    "source_sha256": "e699bc41b7b9b63673784a292d59fc14041203ea982c56813a672f782849d676",
+    "en": "Houoh 2/3 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:178",
+    "source_sha256": "a2fa2a221c15b09bb021f1ab494faf39fc6d7261db8c7a8ac5bbf682bd690b41",
+    "en": "Houoh 2/5 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:179",
+    "source_sha256": "76bdaa9a4e68641bad0be2f57566721b0c54bcd956ee4bdcd23747c6bbb1323d",
+    "en": "Houoh 2/11 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:180",
+    "source_sha256": "79e06830c8aa70d93aeb37d9b95b3a91f052a2c42026dcc21776ba828e1ddd0a",
+    "en": "Houoh 2/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:181",
+    "source_sha256": "189016d2b8f7037d8b17157c33389c54fa2da6ce4408b5f980e6a409bead4253",
+    "en": "Houoh 2/17 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:182",
+    "source_sha256": "b03538fe991a94abcba48d867ab03b9ef0138d6ab99d899b0d7eeb439f3636c3",
+    "en": "Houoh 3/23 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:183",
+    "source_sha256": "703b3288ecca430ee6df9db7763969f187171b650cc3eac1262c662841f6bbaf",
+    "en": "Houoh Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:184",
+    "source_sha256": "d9b94e7508c137d49dee6d78bdbf8e3c169f484b6fbb7607b507f88bd06fc6b1",
+    "en": "Houoh Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:185",
+    "source_sha256": "c152edd1df323cb3bb53ed5c9eb96ebc9bcd7c70ce02fc0788733963e2dad6fa",
+    "en": "Houoh Talk Jun",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:186",
+    "source_sha256": "a5f862ab18f59a7e0f582123eb61d641c6411007783082b8f0d31fb6a2e5b708",
+    "en": "Houoh Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:187",
+    "source_sha256": "f4396c3c79cd3e9ffb972ca2de35e49595a30198969b188198a6c1bd5cf4cfa9",
+    "en": "Houoh Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:188",
+    "source_sha256": "2be31ac4ec074d1773becd075df75f686a205741d53581a4dd7d25c457fe9626",
+    "en": "Houoh Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:189",
+    "source_sha256": "8ceaa678001834b5dd59779df5b8e7b48f46385f9ac3f5e79025e763e3bf5b0a",
+    "en": "Houoh Event 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:190",
+    "source_sha256": "6545561a96050062de961ac40b2e6ec52cd4bb9888f86ffc572866b3988b67d2",
+    "en": "Hou & Ten 9/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:191",
+    "source_sha256": "70d6e9db004aa65b33865e27dcec0a1bff6ed213e22a29a77ca55d378fa04f97",
+    "en": "Hou & Ten 9/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:192",
+    "source_sha256": "1582f1539958b84d21e6726dc43ad04cec5988a58c69a6492dafec628010d91d",
+    "en": "Hou & Ten 9/16 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:193",
+    "source_sha256": "4777d41fea7f7d5894f45e651f00ef31ce02a5f7f73ae27dee76171f5b21cff4",
+    "en": "Hou & Ten 9/20 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:194",
+    "source_sha256": "bf02190fb30179c5128c89d06a11756ce6c24ecb92adebfc2f032c66bd32102c",
+    "en": "Hou & Ten 9/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:195",
+    "source_sha256": "adb99509f2db1155509614fc7c54d93dd150cc1f23ad90d8cf467a1c3a5a3da7",
+    "en": "Hou & Ten 9/25 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:196",
+    "source_sha256": "beb47ee11df11073ff255ac48bd551ea26f02f025970e0ac3f9e1f3c8e759d07",
+    "en": "Hou & Ten 10/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:197",
+    "source_sha256": "5de44721aa53cfe1979dca668a6d37a3510520746c7075abdf93ecf00128b76c",
+    "en": "Hou & Ten 10/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:198",
+    "source_sha256": "a8b8e51d9b06e550279b575c10431a0c7bbb34a0fceb1a48b7fddfd543e9e0a2",
+    "en": "Hou & Ten 10/14 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:199",
+    "source_sha256": "2559e2298fd206f1eb77695c94a2a9726cafc8f8d657768141aa02fb1031b9f2",
+    "en": "Hou & Ten 10/14 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:200",
+    "source_sha256": "86056760bb9b31e3f1b387404c21cda51abc34408ca210a303c956a968e3c687",
+    "en": "Hou & Ten 10/14 Day 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:201",
+    "source_sha256": "be05d05117beef6dba1e1d94b6707c3f9261335da1b36fc3febdd05d70789658",
+    "en": "Hou & Ten 10/14 Day 4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:202",
+    "source_sha256": "22172f96b7f0f0d63430d8daf34d23d4f3b30bdb500da89e5baac7e1d8a162ef",
+    "en": "Hou & Ten 10/14 Day 5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:203",
+    "source_sha256": "cdca592bb7084f1d163ad2658c8d2fc16d193c2e690b5d7ea1f38d156407ff00",
+    "en": "Hou & Ten 10/14 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:204",
+    "source_sha256": "23fb423ffa2f7e0121f0cda62edea68d9b7be45d7b7daa3f55bfe098d115da93",
+    "en": "Hou & Ten 10/18 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:205",
+    "source_sha256": "2f4ac23ed19e5acf6135c31e2f6e1b8598ec3a39fdce8bd9c257f5d58b272bc5",
+    "en": "Hou & Ten 11/6 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:206",
+    "source_sha256": "998c44cfc2e0f91f591b081707ce86d918989aec066ff98d0e2a586f27776394",
+    "en": "Hou & Ten 11/7 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:207",
+    "source_sha256": "d1de872a7b687a3e1ddf59489973ae056ca54e76994bbb904b7007c837895400",
+    "en": "Hou & Ten 11/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:208",
+    "source_sha256": "0f733fb5f6aa9aa76c2c953e87a5317482a39bc75d82a16312b92a173d3ade8a",
+    "en": "Hou & Ten 11/22 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:209",
+    "source_sha256": "4cb119ece60b64648278fa5d9711fa9437a43d7e05b23960b35ea9fc6e693034",
+    "en": "Hou & Ten 11/22 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:210",
+    "source_sha256": "c7cd77709c9e357e43da32c4e96f4683b7e709fddce02a5d7db555270a4c408f",
+    "en": "Hou & Ten 11/26 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:211",
+    "source_sha256": "03fb7275290cd32ebd9771958776092b07231c55d191ed8ab612e89bf228397f",
+    "en": "Hou & Ten 11/27 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:212",
+    "source_sha256": "04a4794e63f2aed2ea01e51005eadc8c0653e3c92e7f2243cccf53295887ddf8",
+    "en": "Hou & Ten 12/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:213",
+    "source_sha256": "f84d8e42a339722201e9362f2b8708cf2b5c0b6a187a8daaa1a2b4ed023eba07",
+    "en": "Hou & Ten 12/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:214",
+    "source_sha256": "1043dbf89d7fc96f12194aabe1097236657580e520af44ff3e46400b9a34452d",
+    "en": "Hou & Ten 12/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:215",
+    "source_sha256": "339392424e1a8ffa5d7507fbf1b23f36ef219ae40986b6dd23f0f2205c24d42a",
+    "en": "Hou & Ten 12/18 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:216",
+    "source_sha256": "194fe2399516c3511913a2aa7c93bd868f7cf1f59f7241918f425b4089809d6e",
+    "en": "Hou & Ten 12/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:217",
+    "source_sha256": "0264d0ef6440644c5209791f4a023bfce1bc98d2774e8deaec0b13d2933d5198",
+    "en": "Hou & Ten 12/25 Night 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:218",
+    "source_sha256": "d943639546328a7dcb7f3f07610bd7bc042d32e1ca53fdaa7873da0e10478c10",
+    "en": "Hou & Ten 12/25 Night 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:219",
+    "source_sha256": "17617c8c3b44d24e412d2f1204ab53d6cdb93f09221d3eaf99cab5c250c6577d",
+    "en": "Hou & Ten 12/25 Night 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:220",
+    "source_sha256": "4e372d8aeb20cb7d2eb5c2ba86d1b4a8facec768867fcd2a4248d2a53cdc4cbb",
+    "en": "Hou & Ten 12/26 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:221",
+    "source_sha256": "102bed088b623c0db8ef05f83047b84e96e49f75e601a495af784e29520c9d58",
+    "en": "Hou & Ten 12/31 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:222",
+    "source_sha256": "186cc612b1d2e825cda31e403ee14d5f8cbf64ec93e4021fffd372f2dc50c741",
+    "en": "Hou & Ten 1/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:223",
+    "source_sha256": "260aeb262d87fb8c18e6d0c7004d9ebaadc228036ae41a90affd590d98cb0700",
+    "en": "Hou & Ten 1/9 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:224",
+    "source_sha256": "c47ee1193d0949bf89f8764f7dcf95a03a21075812b3d9720880b83ca375ec57",
+    "en": "Hou & Ten 1/16 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:225",
+    "source_sha256": "9c01952ae6266fad5eeeeb64494fa1eb0c804a0aa209117a39c29faed8df16ad",
+    "en": "Hou & Ten 1/22 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:226",
+    "source_sha256": "295f1884fdacabfef5a9db1c99e452b2152b519ac06863e01234ca71429731e3",
+    "en": "Hou & Ten 2/10 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:227",
+    "source_sha256": "c9932029d383f7fe6f3fd5796996f1c9f895fb1ab070a33a7dd674d9fa4248e1",
+    "en": "Hou & Ten 2/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:228",
+    "source_sha256": "e46f4f34f898d2f3a7f2c87b58191f0f8d4263da24b6353d8cae597b01b6e8c3",
+    "en": "Hou & Ten 2/14 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:229",
+    "source_sha256": "4c872c258f66804c00d1093994a42aaa2555421b2072d5718013ecfe91458d1c",
+    "en": "Hou & Ten 2/14 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:230",
+    "source_sha256": "381a934f111e4d0c69e990ea3ae1204fa222f4f06a27937e9513450f6cff07b6",
+    "en": "Hou & Ten 2/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:231",
+    "source_sha256": "ba3fa3eb413c8f9eaf821109a42f285a8b2f4bc5c325f8571e6b3d2af58442be",
+    "en": "Hou & Ten 3/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:232",
+    "source_sha256": "9fb2debc82687d0719c36a029d857abf0f20ae3f5dcbcb6ecb3fbf7fbb8a0575",
+    "en": "Tenma 12/25 Night 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:233",
+    "source_sha256": "b69792c6925099e6a8295fb2f3eb1af0f49dc838e7a7947bd62919e38e85603f",
+    "en": "Tenma 12/25 Night 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:234",
+    "source_sha256": "0260950ed6e37e162ca8a0bcf3514ce400c85ed6600db664661ec51fa94784c6",
+    "en": "Tenma 12/25 Night 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:235",
+    "source_sha256": "c3bc54ad94eed2b32f21e7afc8a701fd03e5988318455d1521ccf1fa5d83721d",
+    "en": "Tenma 1/1 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:236",
+    "source_sha256": "1585face57e5f674e228ee282d4e8c9828f1ea0784c0ae5f0b0619249987fbf6",
+    "en": "Tenma 1/1 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:237",
+    "source_sha256": "67f2b1cd1a18c8b032107716a9d45f6f7a0f3b154a464c3f8f997612526fc1c6",
+    "en": "Tenma 1/1 Day 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:238",
+    "source_sha256": "a448c3da46dcfe335bd55d7457ac7d19d58c0ff63f30fad57dcd223427419df8",
+    "en": "Tenma 1/9 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:239",
+    "source_sha256": "1d782a5857b3f239176e02814ba4ad3750b32f98a72abd4c3bc7377c6a020cf0",
+    "en": "Tenma 1/9 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:240",
+    "source_sha256": "e704f149e1595dcaf227c53f43d43b24206b8d6830c6404a209b92b2555e3c3e",
+    "en": "Tenma 1/10 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:241",
+    "source_sha256": "e767b2a11d741647846089342b69c7c2b22bc5f2327c434a9ec34c70eae35a4b",
+    "en": "Tenma 1/15 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:242",
+    "source_sha256": "9dbaed60fc6649c48aff8434b1971cef564fdcad07c2e0f9a310769c1771f94e",
+    "en": "Tenma 1/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:243",
+    "source_sha256": "ead8201fbbcc69b0ad23d0efb4a14139683759871609b9ca4c596bc671aed1ee",
+    "en": "Tenma 2/6 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:244",
+    "source_sha256": "350933d437650e9c30debb80c35672ffb68d2d08570522ba05c040bb265ef412",
+    "en": "Tenma 2/28 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:245",
+    "source_sha256": "8f443916546256a36aad961d51357d45c8c1733f3ee67711a5b62d8220b5823e",
+    "en": "Tenma 3/9 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:246",
+    "source_sha256": "5386ec76be4f273c9ff41efbdb486c8e846578c25b9dbe235e34ae85c743e72f",
+    "en": "Tenma 3/9 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:247",
+    "source_sha256": "c911195151c25ab8ca7e29fa77260856790e775669250a64ad95e747c11a4fbb",
+    "en": "Tenma 3/9 Day 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:248",
+    "source_sha256": "fd8e0cb4e17c795b3b92dfb319d731eca44e86f60a09fdb5cf06fba5e0e620ba",
+    "en": "Tenma Talk Apr",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:249",
+    "source_sha256": "99282bbc92b0e634708f1254aac004ad5a58bf0fe1d83b84a7d24c8cdc822da3",
+    "en": "Tenma Talk May",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:250",
+    "source_sha256": "27eae6cfa3652d674bc9668c335a117b022d6c656e6c0e24cb663ac7aa7133b7",
+    "en": "Tenma Talk Jun 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:251",
+    "source_sha256": "a03d75df6fc3b6d40066fd5ca774ff68275605408ce6de3d0f5c3d816d272ea4",
+    "en": "Tenma Talk Jun 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:252",
+    "source_sha256": "5f123570301c26d70296b4a3d680da0987aa4da228889cea716ff039c079e467",
+    "en": "Tenma Talk Jul",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:253",
+    "source_sha256": "e1d6eb7b9896d38507a2f0bad866ad24792373b5c59df1673012f1209c572170",
+    "en": "Tenma Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:254",
+    "source_sha256": "8ca24f96df0f7a9e1c02a1be54fbbc074a9268f55e115dc005ae44902a081b6f",
+    "en": "Tenma Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:255",
+    "source_sha256": "7da8073dd677279cccd1fa85a188e950d3ff32ecce0014e1319fb61c487ea8cf",
+    "en": "Tenma Event 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:256",
+    "source_sha256": "8ddd6caa398417566a244d9c0d21a3606abb5474ca6aca52c9bf36abfe79b934",
+    "en": "4/3 AM 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:257",
+    "source_sha256": "bb59a4a3ca6c7f3a1e02b8308e642e0e7e274bbe758f7a3bc02f22e8a91770c4",
+    "en": "4/3 AM 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:258",
+    "source_sha256": "8a55957d806365dda6c7e6327cadb733f7f830ccf61019547fbc854127650e6b",
+    "en": "4/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:259",
+    "source_sha256": "22e742302a092564d9b7e8cc8da252608cffc1e1e1aea1fb00ee20a76c12884d",
+    "en": "4/13 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:260",
+    "source_sha256": "9e5a8354260b06c05fc8612ec78d6203eb7e1e1c62d4769c8ad78d2545149602",
+    "en": "4/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:261",
+    "source_sha256": "5a5c1b12114737d8a71c0fe730787e9c913bc964ecd3a2a36f3fb772f64d5988",
+    "en": "4/17 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:262",
+    "source_sha256": "5eb281071da95bcce885a3295b7eda7daa1d0cdd9d20b1ca0fee87b0d7fbcab2",
+    "en": "4/18 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:263",
+    "source_sha256": "41d07d74378400bb897fd3ddc6e0f47e0047e83dc5c94722f6b73cd6d65b2652",
+    "en": "4/20 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:264",
+    "source_sha256": "294c2011a4eddc549938e4419c50098e876a30284c4cbc5771312930e3a2c6ed",
+    "en": "4/21 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:265",
+    "source_sha256": "ebf7002649800105d34a5915b41d70cbee8c6b5c9a285bca392d7cc6b42581ea",
+    "en": "4/28 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:266",
+    "source_sha256": "f5c7e5ef42eae3826ac61d2de586587e5258e36ef0b1e98edf70239570d12c6f",
+    "en": "5/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:267",
+    "source_sha256": "545a4fa5ef51b624f84f57288b0dc576b1006f0f86500d6d87f9a2ef95746f4c",
+    "en": "5/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:268",
+    "source_sha256": "70193a2e1cda7355861f7c53c8a40fbf559b6c2cd8489d4496472c5911365231",
+    "en": "5/3 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:269",
+    "source_sha256": "6ef4c670ca32271b1fd81f959899f53a279f02ea6daf127a11a5a1883e638c62",
+    "en": "5/4 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:270",
+    "source_sha256": "b870b30ee0489a0a49dcf3ff76bfabc8764e0d176916efef6c681bf0fe54d76a",
+    "en": "5/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:271",
+    "source_sha256": "985b6691f1eeac49feb6a19f3a9fbc9cb401157ca828ba6b892a4c6ae1664f8a",
+    "en": "5/9 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:272",
+    "source_sha256": "bfe4d2ff6000abbc6631b7ffb4e59aa573ef7c11a604b7fa5b7ecd557fe2edba",
+    "en": "5/10 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:273",
+    "source_sha256": "8632408ee45c44a30fcd13cbe87f5e5dd9be0fa0ea4cc9156734d82c9ff192b5",
+    "en": "5/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:274",
+    "source_sha256": "9a68cc68c63c7fe4c79b3550ee93b56aff9f75e953cd6fc3b0983a23d83b7996",
+    "en": "5/15 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:275",
+    "source_sha256": "6d385884e619605f864c2e4931697576d2f4b447d07f93fd9fbcad4183ba7c45",
+    "en": "5/16 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:276",
+    "source_sha256": "22256a08a4b6a2f3dce0d837139e697e001f2e43cf9688e173254519bc6c225b",
+    "en": "5/17 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:277",
+    "source_sha256": "c57c41f79a0fda4d46aea9e171be476d87d0802b806ee0f3adb9dce4a3632983",
+    "en": "5/26 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:278",
+    "source_sha256": "8d69d1cbc3ad941f538189e2778b5fcc1dcfb5ead03d3a1b7b2b1e5c1767e259",
+    "en": "6/1 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:279",
+    "source_sha256": "a99d7007d740c1fde5690e37e0c51468525f24befb0df9cbdfe00a2e63f3c089",
+    "en": "6/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:280",
+    "source_sha256": "06858ba0a94484d9c2e2b2d800a04cc95419eb89c13b25a14b09f220d2902fde",
+    "en": "6/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:281",
+    "source_sha256": "db20d45e662c52795c252a81d835bdbc53ceb9645977380d53582325fa18accd",
+    "en": "6/5 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:282",
+    "source_sha256": "ed3a83be47c58328afce5d7a398fcd80e1bf471922137af64d1f165a1f163100",
+    "en": "6/5 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:283",
+    "source_sha256": "c05c6e19358b551fa6000461a8fa0537e12d311a8098d35b27bf34ed676ddff7",
+    "en": "6/6 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:284",
+    "source_sha256": "f6caa26108419e8c071570f132ee02806c6933248d08a5e7df5dddb13a51a9dd",
+    "en": "6/7 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:285",
+    "source_sha256": "bf087e859ceccf5f50ba5263d4acf719a3892ac134a333cdd47d25ef89d6b2f9",
+    "en": "6/7 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:286",
+    "source_sha256": "1b57d0e23811ac419c02db890222e1da8dee5f39604a1147840660878b27c8ff",
+    "en": "6/8 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:287",
+    "source_sha256": "046fde2d55a31515739ae928bfcfcf96bfb679c0c8b70f4dce1191d7c9274627",
+    "en": "6/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:288",
+    "source_sha256": "73f4d1c3a47a55a0da44b34b3d64d725fd5e49685aff104b0d0fbc93b2dc021c",
+    "en": "6/16 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:289",
+    "source_sha256": "33f4071c0444e2448de0f9b36f251e0426afdb740e748cb9907c9438be313151",
+    "en": "6/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:290",
+    "source_sha256": "d682f31f8ea2051f1f6c99ab4ac5ec801f32f545322a702671d66d6008b4dd59",
+    "en": "6/26 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:291",
+    "source_sha256": "141ae785d6e6115eac31b5c9ebea038a93da943c6627306acc8422d28c5bd55c",
+    "en": "6/28 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:292",
+    "source_sha256": "f7e6b259c51a1c67c3a2c3903b607e57477d1cf0cfc08c05c55feed7be41ee89",
+    "en": "7/2 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:293",
+    "source_sha256": "5c48f106b7d11e1af7cb05ecb3ca8a2f58c8f4f8aa32097e2fc695b05f2c0bbe",
+    "en": "7/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:294",
+    "source_sha256": "4eef04d0b7c48fcc72b6a98e121af963b8f10b8a7403c0940013889b36b4e28d",
+    "en": "7/12 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:295",
+    "source_sha256": "48360a300e17b5c32963bcc38a57818962f35f132962c0bd6613ba7add3198c7",
+    "en": "7/14 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:296",
+    "source_sha256": "6ae256ff9026ef66f1b01a7f604aa96ba0b7373bc15095ded412aded05fd1e3a",
+    "en": "7/18 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:297",
+    "source_sha256": "1423355ad4147f4a45d42cf2c3c022fb7f6b140c681f727b66ce759230b68c6f",
+    "en": "7/18 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:298",
+    "source_sha256": "8ef3dc5b836f2bb7747eb23a6bb19caddc065c09c18026939cf3f3c644713d66",
+    "en": "7/18 Day 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:299",
+    "source_sha256": "b8efa88908e49bc4c71643e044b921c42ff9e83f2a9a21983fceb6ae6b0e88c6",
+    "en": "7/18 Day 4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:300",
+    "source_sha256": "29d12236ef45ea22c0df6cc32c64263d44a019dcfdba24c11b017bb71a03d387",
+    "en": "8/8 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:301",
+    "source_sha256": "0075b71178f6f68da8df098bb98bd59e1656129f2cbd9763476a501088fb56a3",
+    "en": "8/13 Day 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:302",
+    "source_sha256": "365fedeeb1785416c5b3c827e7f0871b7de12d4a4b9752cb28d52d3e0f4d8ec3",
+    "en": "8/13 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:303",
+    "source_sha256": "b806a0f4060091966c8085353e80d9eeff49783deb1939a5dd533c1f22c5e0e7",
+    "en": "8/13 Toto & Kon",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:304",
+    "source_sha256": "5f195a2b2231f73e11a7d590e72589ee54dfcbabebc236f7dea2eabae64c7dac",
+    "en": "8/13 Kira & Mira",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:305",
+    "source_sha256": "e1850b8da6ed2ce95c44a6dbfb6ddfd901dad5c1fecd55b365bde4a808c2f799",
+    "en": "8/13 Hou & Ten",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:306",
+    "source_sha256": "52fae31d850348f46fc987f5abf61a59837f7a1986ec4dd081154c87b72e1a1f",
+    "en": "Talk Apr 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:307",
+    "source_sha256": "8c82f9eaa55ac50704a900f1022b58aab45460d86652ee36000ad510fd4e3cfa",
+    "en": "Talk Apr 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:308",
+    "source_sha256": "1ea021fc16cb468c48d3cfac7236e5800b14481934c851adcb8cc96b25c78fe6",
+    "en": "Talk Apr 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:309",
+    "source_sha256": "b7d02f2a09f9b25f32d022c6a6375d31b89df5905cd616ff4ada7525f230fcee",
+    "en": "Talk May 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:310",
+    "source_sha256": "4425163cc1bfad2c1b64b67484724e8c92d8ac8ea5ddf7a24f5c9b80e6406cb6",
+    "en": "Talk May 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:311",
+    "source_sha256": "146e951ace2d929265142dc5613b3202837d8905cca0d3dce77e7d0fb124bb19",
+    "en": "Talk May 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:312",
+    "source_sha256": "60428f763854326efc9e744a791ee375f9b61499d268be8147b20618c27ffcd8",
+    "en": "Talk Jun 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:313",
+    "source_sha256": "ec2bb331a4fc063ae21199bb1731909325362d884ddcd016beb711829d258c89",
+    "en": "Talk Jun 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:314",
+    "source_sha256": "5bf34ff0569d9ef43e3d3dbd09e5c801b6423414dd9ccfc67cdf99b94c476632",
+    "en": "Talk Jun 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:315",
+    "source_sha256": "ce85c011fa3ec8ccdbc87927099d6a5382b188d3abd04591d8c67b74acfdd8cd",
+    "en": "Hikaru Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:316",
+    "source_sha256": "839c33f21c10826356ee5be3e8b0c1d293a42a9481fd3ac46c1a8da31f34fe99",
+    "en": "Hikaru Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:317",
+    "source_sha256": "24972d12f796a5e16ecf59bf3ae59f7ff16103b2eda3b4d3ca4782fc4de3f21c",
+    "en": "Sakaguchi Event 1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:318",
+    "source_sha256": "05f8000760e6003c65b3fdd676363431f71925d6ff65512e22367557409acd2b",
+    "en": "Sakaguchi Event 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:319",
+    "source_sha256": "766d052bb3f74cd96b4e9a44cccc586f483fefdecaca1c376e36244cb3473859",
+    "en": "Apr Bad End",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:320",
+    "source_sha256": "c23df8934350f8239a4552fd6095daaf2f57721b2f4043438c0814463c2f40b6",
+    "en": "May Bad End",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:321",
+    "source_sha256": "f28557973a6735235dd5c8f579e705d6989f9870f0bbb0b44cf32deee1e2ad11",
+    "en": "Jun Bad End",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:replaylist:322",
+    "source_sha256": "62cd1f9447f109213bee3e94822d5f444c1f1a93d1357677b860d5653d7e3849",
+    "en": "Jul Bad End",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:0",
+    "source_sha256": "a28ba076630fcb89a3349e504b61ef1084ae770f4854c8a7f8f05746c2cb137f",
+    "en": "Mirako 4/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:1",
+    "source_sha256": "00d6abb4c8fe6da59d7abc06f4bdf367b26ff5b50f07f47b99f7c21977639268",
+    "en": "Mirako 4/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:2",
+    "source_sha256": "87a41d7c613a93acfe239c44369e837d0880d6839ae72b333aef24b972458601",
+    "en": "Mirako 4/14",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:3",
+    "source_sha256": "fda732388798d71aec1b69595d7be364b4a9deff1dad0e7facfabe0c47ae32aa",
+    "en": "Mirako 4/25",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:4",
+    "source_sha256": "4ea8453ccba414437c109df280087bab99bec304ead16e326b09093bca3702a0",
+    "en": "Mirako 4/28",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:5",
+    "source_sha256": "6a9a55697633ec38ff8c79fbb220d9eb8372f8fcc6f41419076dedd4344c090b",
+    "en": "Mirako 5/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:6",
+    "source_sha256": "947d1d08b7f6e5510663195d6b01e2db914f6cf12d4dd3632da77f77d7c7badf",
+    "en": "Mirako 5/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:7",
+    "source_sha256": "ce27b5d7e48ea94a3c528fb9d133ed7e6c9b3fade061c3af1f2116f85621fba2",
+    "en": "Mirako 5/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:8",
+    "source_sha256": "f41aee38bfd880f4b6da0e5c6b9bbadad01cd015a252d57e054c3a702952478c",
+    "en": "Mirako 5/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:9",
+    "source_sha256": "273d1de9e7950fb80f466653980f6b04c52d54ffca873f15b8e72174ee7afa1b",
+    "en": "Mirako 5/14",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:10",
+    "source_sha256": "b91a112de1c62580c443d8969badeb36ce26b1810f5496027bf329aeefb5def3",
+    "en": "Mirako 5/22",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:11",
+    "source_sha256": "23fa08bea2e9ef8cb8aacde97178de06e7bb0ee71ce465d06d2fc7b09e5afeff",
+    "en": "Mirako 6/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:12",
+    "source_sha256": "e51adbffbbcc2183226282e65d4d322a1a1a0c481d99b1cc436bcf7ab7011b11",
+    "en": "Mirako 6/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:13",
+    "source_sha256": "01cd1e3e14b3da135c4b82f66a1f234cda576ede9378e8edd2b2d779d6fd7bd3",
+    "en": "Mirako 6/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:14",
+    "source_sha256": "202aef2bfc9a405aa5d73481377d502f4c0d80b41940aa18b98acef079ca0127",
+    "en": "Mirako 6/4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:15",
+    "source_sha256": "527f7b80c4645be5a8cb7c2194ef756724f693fd70a79d96f0a3c3f5f34668ac",
+    "en": "Mirako 6/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:16",
+    "source_sha256": "3445758bf8d81dd180062ea734520e7dd15888debcdf6fe0f157a5da7666a54d",
+    "en": "Mirako 6/8",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:17",
+    "source_sha256": "2e18930aeb6078a98c245b9d2318ae232e095dd98e99c6eb37732444aa5ebc55",
+    "en": "Mirako 6/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:18",
+    "source_sha256": "44e493aa2117d1794ee09205c74f0b5dee021c20e85a0ce3be9da9998ba55200",
+    "en": "Mirako 6/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:19",
+    "source_sha256": "e4d4abe0f60a09a61e5d55671d5b20eefaf8cf36b97972a81551fe55950a2016",
+    "en": "Mirako 7/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:20",
+    "source_sha256": "0048d1dcad5fcbbafe50441d1f6058a48d96420f6ac43bce769bc8bcd62bbb25",
+    "en": "Mirako 7/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:21",
+    "source_sha256": "ce35d95a0e8cc65a54a73766838fedf63d2f2f1bea60887cb513c95efc66c275",
+    "en": "Mirako 7/15",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:22",
+    "source_sha256": "672da80e684332443b3a5a0a0bde9d516f70875ee1b25bf0dcde1fcaffd0a899",
+    "en": "Mirako 7/20",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:04mir_scenarioreplaylist:23",
+    "source_sha256": "99d4a16f4cb96d8382ed2173f9d1cfc55e34635b44461e9c8efb80c9c7e79706",
+    "en": "Mirako 7/26",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:0",
+    "source_sha256": "d4791fb11477fe30ba4df1a8faada2b28b2b8855f65e1a06166ed650c671fc94",
+    "en": "Park",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:1",
+    "source_sha256": "5906373941ba7a4d2d139c6e9e8d8c9b8a290607b1613865032ae97b0494462c",
+    "en": "Shrine",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:2",
+    "source_sha256": "5879e3e1dbecae0b1281c7ac8c837eacada9d4b1bf74a32c7099ef182c098bff",
+    "en": "School Route",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:3",
+    "source_sha256": "df7a65bb1371b4419398c0760cd46a47118e1b0668837a4271b37c9eca0cfaff",
+    "en": "Classroom",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:4",
+    "source_sha256": "0bd054941f8171bbf8eceea9bdeb0ce8fa9ea62236d5ccde752e16659fd926a7",
+    "en": "Gym",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:5",
+    "source_sha256": "61a487c630456e021dfe73cc2348c99a87bb7f0a236b52a2e70c05db00d3b084",
+    "en": "Athletic Field",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:6",
+    "source_sha256": "c0d53da1280c681efa7753777f504fa8a0df6161f5b50516286b65a95e2208ee",
+    "en": "Hallway",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:7",
+    "source_sha256": "34ec5455463fa1c518ade6a268841013e50ed4033c0eb79689ad7a3a151cf336",
+    "en": "Riverbank",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:8",
+    "source_sha256": "2113227fb3b5106f7eea972fd7ea9fa0e217bcb7436e3646c5b3655a23344348",
+    "en": "Warehouse",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:9",
+    "source_sha256": "fa30a2b1bdcb9b963e40ba2cb25953870014139a0b0faf73d587b9e3026f27a2",
+    "en": "Building Exterior",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:10",
+    "source_sha256": "b162c9833bba6a7f1050903dcd07af858b0e6a166cad7d6673c01db5dc0fd878",
+    "en": "Rooftop",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:11",
+    "source_sha256": "8cfda54cfc1fbdcca4c695f7cd552787726b09b31556b1987aaee91a4df98109",
+    "en": "Shopping St.",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:12",
+    "source_sha256": "debadfc50287b557a320dcdcf8ceb9befeef989c0cffed68a7e6a61786501463",
+    "en": "Main Gate",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:13",
+    "source_sha256": "26b302fbbe4a8a71b809afb4bc8b6c343bed3468e628405eef5748c44028c40f",
+    "en": "School Entrance",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:14",
+    "source_sha256": "2b40c5878e17989da5f2dc1a134caf1f61cf97cc822dd24ef92eff7d8871baa9",
+    "en": "Infirmary",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:15",
+    "source_sha256": "53e5e276999d5674f7c322564a9c45d89dd01a08fadee9761f22a67f3fad076f",
+    "en": "Station",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:16",
+    "source_sha256": "c6f5e915965a1f8f81e1d23773a8509644023b1dd87961a652728e58f15da9af",
+    "en": "Living Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:17",
+    "source_sha256": "7af5e6cfbfb3fdf815d3cdc251c8a569425ed5237057f539a908da6cee3bb031",
+    "en": "Hinako's Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:18",
+    "source_sha256": "d15bbb2516a1113e437416ab893236488c8eab93f900010b73ac840261dbbf41",
+    "en": "Store",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:19",
+    "source_sha256": "919154ebae2482e9414c7d500b36fc14d2574e4251aeaa9e140bd2364b436ca3",
+    "en": "Warehouse Interior",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:20",
+    "source_sha256": "806c2feebb62da69c229d938ccc93608fde40c040867fd969e3e36b475646fa1",
+    "en": "Studio",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:21",
+    "source_sha256": "82a5a24bebe73ff6651f47699a40b82189d2586d873f62323c53d95e741a2850",
+    "en": "Pool",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:22",
+    "source_sha256": "4bdd04773ccb399001da7174d2f062977d6c08bcbcb2a06896ba34638e68fcf8",
+    "en": "Konparu Home",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:23",
+    "source_sha256": "4c49b597350b38246518f97d2d2fcdaf02295566b773664f6d6b495f2af14fe5",
+    "en": "Arcade",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:24",
+    "source_sha256": "6883612b4cd674e0a0189144e21b0b61f258e58a77d012c53deeef6c4a7b9527",
+    "en": "Office Building",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:25",
+    "source_sha256": "d32d1fd121319ef1a706f847706b4316a48c8396a270e2db3269744661d33a53",
+    "en": "Downtown",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:26",
+    "source_sha256": "d1f79616edac8db0580320aefcc1d55e9e663b6b4d35f778426c0982a528da43",
+    "en": "Onigashima Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:27",
+    "source_sha256": "4e8a68838064d783835aa75df85eb336381e653059ba61cebbe48a099f4c5be0",
+    "en": "Kira's Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:28",
+    "source_sha256": "cd920d3c1bfe71b7bc6aa0034a998a1d6d95ff7a3963c1833785b393ad7f8aa7",
+    "en": "Hospital Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:29",
+    "source_sha256": "3049bd9429cb91d0cec7ee49a32c3e03ffd1aff5d93eb4f41f01b0ac001b4436",
+    "en": "Amusement Park",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:30",
+    "source_sha256": "0af58228c22b133c5bdd0f6445db6da234ebb2d2fa326d774ee81421630a0c3b",
+    "en": "Stage",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:31",
+    "source_sha256": "0edfc213b2c45a845881a59b62f0d67bcfd80065792d9df654ba0c95eb6ba4a2",
+    "en": "Dressing Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:32",
+    "source_sha256": "eb8012d8e31dee8b4c77444f23963602a228211f9d2282f4c13c6b8b8a91528e",
+    "en": "Building Interior",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:33",
+    "source_sha256": "444fc93ee830e7d3e73ea3746fbd9e8a8a0f3be398da7d186c2a73b6aa7c0768",
+    "en": "Kira Home",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:34",
+    "source_sha256": "1cbe627c95de5a62bd5f39580d39db87faad3ab8a2240c69ec5ee7f3d604923f",
+    "en": "Family Restaurant",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:35",
+    "source_sha256": "df84221937341d290bc603e1639cd002d2e7b16e51d8780bc1cfd991842db2d6",
+    "en": "Minowa Home",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:36",
+    "source_sha256": "e84a36aafc1147f6eef3b0604191fd0c4f5a0e874fcadee19ed55657750c1667",
+    "en": "Residential Area",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:37",
+    "source_sha256": "5ec8fc5aaa27dbba345806e618c24e58b5e15f3e55eef375c551850540f1f3f3",
+    "en": "Shop",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:38",
+    "source_sha256": "2f549a5e31fe3c529f3f1cb2c891601ea53e1c6766c8ccc67e43e5870e8bfa08",
+    "en": "Recording Studio",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:39",
+    "source_sha256": "370f7578b4265efcb3b6a3c78b9e5e8e697f00e867661fc0adf3c652c2b0fd3b",
+    "en": "Back Alley",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:40",
+    "source_sha256": "4335d4140c623879394d90d3a15f06272176153c1c173750860b6a6d57467d6d",
+    "en": "Hospital Lobby",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:41",
+    "source_sha256": "87b235b16101f668be909bdf69aecf29b633c0c408d98a80a68f5d1d7d2b15b2",
+    "en": "Tatami Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:42",
+    "source_sha256": "556d2d1bbe10ececc8a062942ac52901ac55e157a9eafecf5f8e398dc645ed11",
+    "en": "Hotel Lobby",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:43",
+    "source_sha256": "dad4d84c70a8d97f395871fd3d6928d7a7219797db06240027cebb12a5209cac",
+    "en": "Summer Retreat",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:44",
+    "source_sha256": "58d07b8a69516695e44b5cfd5da13a562d923e39c777e4ecde9a0ccf139e2b2c",
+    "en": "Kyoto",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:45",
+    "source_sha256": "b15625328076795cc434a0c9ffea4161dbb9978a2fa059940a735b81d65f203d",
+    "en": "Near the Stage",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:46",
+    "source_sha256": "94f5801ec32f7aa6bfc6b59c8e170ecd2cb921827598e0d2456fd34766a40e8b",
+    "en": "Ring",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:47",
+    "source_sha256": "44ec5ddfce336444ce0f950629b3780de9306d058d15076c9ba4f0cf53e81613",
+    "en": "Stairs",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:48",
+    "source_sha256": "a53647b4f046bfabb813d2071e6067bc219badb80a9fdcf593196defe7870d6f",
+    "en": "Uramishima Family",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:49",
+    "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+    "en": "Sky",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:50",
+    "source_sha256": "b9883be46c8d9e9d91b502affd70b2282989e4577a8138f61c024d38cafcea96",
+    "en": "Onigashima Hall",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:51",
+    "source_sha256": "3837160d6eef1485355b181363b4ef308d694e8a1ae227ebc423f6fc8ccb1a76",
+    "en": "Onigashima Home",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:52",
+    "source_sha256": "7e37ddc6fd8cdc00fbabdc46b60db893d336e9324f149ec80dd152810edb8027",
+    "en": "Girls' Classroom",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:53",
+    "source_sha256": "61a794184ac261fd3933f7dc6bceea7185319726f99e19e87715b6602938ba41",
+    "en": "Camp Dining Hall",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:54",
+    "source_sha256": "2511c62ee02d148c8639a2d95c5493ffd0e9c6c182c1c41e51b6fc6f939cb648",
+    "en": "Camp Tatami Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:55",
+    "source_sha256": "7fc46bd803a5e5681f717a6312cbdfd4f48de97f372e7a9d9421d0696c925762",
+    "en": "Onigashima Dining Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:56",
+    "source_sha256": "1d63babffec0ae93d73c291c81b045faa7b9b6e0477ba9b32710c8ea4e9ede88",
+    "en": "Hinako's Room 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:57",
+    "source_sha256": "0a401667660bf6bff250551afe4183d868071ef9647a19361d96b6e07d5def13",
+    "en": "Hikaru's Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:58",
+    "source_sha256": "f44866f27e5a89d77875a336745e8e6067dbca7c837a3cccd4df81eb616cac36",
+    "en": "Villa",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:59",
+    "source_sha256": "0ac6d5192ec21d34f7d6e0b0246b06d5cbaa2600cfcbd48f2363d1e3d22e76a2",
+    "en": "Beach",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:60",
+    "source_sha256": "847bb361cbf9d4028248e5f3adbe662ae26ef6ad9354ed8a4567b8c9e808bddc",
+    "en": "Back Passage",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:61",
+    "source_sha256": "526f56ccb61fee51f1670573d1a53c9da77d5784872b332db233444692eafefa",
+    "en": "Houoh's Home",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:62",
+    "source_sha256": "81de3ef798644173b3ce4e6242ca6dd94258a3a38c4206043a2cb54294caf17f",
+    "en": "Campsite",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:63",
+    "source_sha256": "a9209190bf5a7c0102c81cdf835b782416a480e9cfaeb9942c1c93cfdd4b5268",
+    "en": "Gym",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:64",
+    "source_sha256": "25049f2f49358dda1405ea7d5913fb99894fb9257c9473e8f2ea71cb3ab74f35",
+    "en": "Masakari Family",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:65",
+    "source_sha256": "23e3f44c65853ce2588d4e9915d489a0907ff869f4529cc3883c562d2843cde3",
+    "en": "Ski Resort",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:66",
+    "source_sha256": "6f9f79657b72e383c5db985250645e8b9826c9ecbc56796611caec0b648675e4",
+    "en": "School Trip Hotel",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:67",
+    "source_sha256": "9593b2c5a1b88a38483336ddae6603f17550b716d16e2b7c4a3821d0d326a233",
+    "en": "Karaoke",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:68",
+    "source_sha256": "c43fe4333999fca8f30d947959012e7845c256c03f344be66669fd1841445174",
+    "en": "Library",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:69",
+    "source_sha256": "9fb3d74c3065dde95313630ade7dba5d4abcd5d4d3e331affecfcfc3aa360408",
+    "en": "Beach Hut",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:70",
+    "source_sha256": "b5aae693581d12c80a2a190583804d097a4dc9eb092b7f8fa06262538285f54b",
+    "en": "River",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:71",
+    "source_sha256": "5f8e490558897efa493cfbd5d78dfa22de2d997068ef7ab64282edef82d67351",
+    "en": "Forest",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:72",
+    "source_sha256": "af009c33a22fe72d3667e17655d40857fbf5ba0df162d2ae69247e64cf06c630",
+    "en": "Hill",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:73",
+    "source_sha256": "1979449d62075abf9828ae634d20e3912ac5d7e7c82f5ed3071521d7959ec066",
+    "en": "Banquet Hall",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:74",
+    "source_sha256": "1fa75d1bc232da51b7f5ac249ec9e413b1521edc0315a1380b36fceb325cb5fb",
+    "en": "Festival",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:75",
+    "source_sha256": "4427d155781bb3eff9f0c557bb1c640bb4a648e9218b4426af308ed37a6aba7c",
+    "en": "Mirako's Room",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:76",
+    "source_sha256": "a1d155b8a132532da3805001966a344535a4e9cc0a4bd775337fc97fe5871815",
+    "en": "School Side",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:77",
+    "source_sha256": "b413394dc0dd82a02546217afdedcb3e7b3c444a549ebf1acae6d514b01df291",
+    "en": "Building Entrance",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:78",
+    "source_sha256": "248503f8ae2e766d4079522637649ff3081e90a4b27500ae2ff5e18290612729",
+    "en": "Masakari Warehouse",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:79",
+    "source_sha256": "4cf316d7c7877474c5d3bc79a8e0726a42103528a2ba8cf76efcec402cda2adc",
+    "en": "Store Rooftop",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:80",
+    "source_sha256": "5923bd77309442040fcb82a8276b4db709e5e6b31ff2332d3f5516215de77dae",
+    "en": "Inside the Warehouse",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:81",
+    "source_sha256": "1e950f4a1383366a3d548b8eaf845ed7ba6d849b61a4fc08a3d42a741740c31f",
+    "en": "Gate Construction",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:82",
+    "source_sha256": "2e2023e967606be6271bd1cf19773dfb716f61f970e56a12b85d4e0df5aafdbb",
+    "en": "School Library",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:stage:83",
+    "source_sha256": "263a7139bea6e9af0c51612cf319527c09f622db8411ce631dd2942dcfe045bc",
+    "en": "Overcast Riverbank",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:0",
+    "source_sha256": "214d6f7592e4f8e7136806ce293665a9985928fed08e5c4f3d26a3255e5c9aae",
+    "en": "Houoh 4/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:1",
+    "source_sha256": "c3ae44be2dc37b0738dd59b54d9b9c400d1d4934a8d6b9d804dbf89e1bbfa93c",
+    "en": "Houoh 4/14",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:2",
+    "source_sha256": "5c4ce05771f842b1f4fd0fe33f591db56ba0a0a6aa219863c088370d44f5fedc",
+    "en": "Houoh 4/15",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:3",
+    "source_sha256": "224f16009ece86fd2b248d8329be6dbce69ff5de484d736960fd3c959ff6d4e6",
+    "en": "Houoh 4/22",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:4",
+    "source_sha256": "24bfbd9e3a7cffc1d0b919f3b7a3efb42b0c605c0961ff6e217fa48ad062a6bf",
+    "en": "Houoh 5/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:5",
+    "source_sha256": "cfbc36cc278b5dfa6276cf40a6116d223b8778362fef17064778e8faa10af966",
+    "en": "Houoh 5/8",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:6",
+    "source_sha256": "6dd99824d5afe491b96b767e770498affc62186eea66f9b6beb0468c2e7b5771",
+    "en": "Houoh 5/9",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:7",
+    "source_sha256": "8c87ffa26d44b384cce1554a631ace201142e7d00c323c7f8e587d4330746305",
+    "en": "Houoh 5/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:8",
+    "source_sha256": "90a1fd840b8dde191420d5b741d82879a3e24886b987e1750cc6d4fa91cf4d03",
+    "en": "Houoh 5/12",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:9",
+    "source_sha256": "ab47c8dc338a42b384d0914179dc8619bc27c10c44a1d2a9d11fc44e1a805fb8",
+    "en": "Houoh 6/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:10",
+    "source_sha256": "654f5bb7c721e72f9bb82b330550327e2bcb90c0cd917775df089ba15640c7cc",
+    "en": "Houoh 6/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:11",
+    "source_sha256": "2d2545c0a38f9f1ed130927a048cd1b6197fa9bf3a94badb94c0a39587e84040",
+    "en": "Houoh 6/6",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:12",
+    "source_sha256": "dcafc898f55a70386e814df271fd242770706b43db1fc8576df5b89d409cd541",
+    "en": "Houoh 6/10",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:13",
+    "source_sha256": "cfea254f4753b80a4d7258db2a7ee56dd6ac138210fbeef8bc500503962229f8",
+    "en": "Houoh 6/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:14",
+    "source_sha256": "6519fa8ce650b8a73b10422ef355b58ed722a7dd5298f1c1fe737689f7f75df3",
+    "en": "Houoh 6/12",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:15",
+    "source_sha256": "33d14275ca05de12e91044b8f1993ed593c4f0d3af00bd6e147be3ffbc6e78fd",
+    "en": "Houoh 6/17",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:16",
+    "source_sha256": "7663008381462e3a34471486a949c740fa617983e9b5219d566e86a9c294bf0d",
+    "en": "Houoh 6/18",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:17",
+    "source_sha256": "a60541dd02d66924f06c8c238c986030f825f14bfcbafdb496156c40fcc09ef7",
+    "en": "Houoh 7/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:18",
+    "source_sha256": "d65020fa898a1068781bb126645646d8edd10f57b26113bb2ac8e6237799b4d4",
+    "en": "Houoh 7/9",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:19",
+    "source_sha256": "496dc6ffe6906590b2f3a885eb7782ad80c447f6905fd8ceda45ec63938c617f",
+    "en": "Houoh 7/10",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:20",
+    "source_sha256": "afe785fd8688fb57ebb48637162ab788f46d27b84f897fd5c372f55d8d477624",
+    "en": "Houoh 7/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:05hou_scenarioreplaylist:21",
+    "source_sha256": "020e3c13e4c546ff16b7096a08691dc006cfa221c45ffa8b6f3273170b443ae2",
+    "en": "Houoh 7/14",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:0",
+    "source_sha256": "04f67e1ef157caf48cfe44933a60e678b7b77d3a3f6e7d7c4cea6dc71cdc4aed",
+    "en": "7/20 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:1",
+    "source_sha256": "aee3f0fc43e8b6e0b94202f9f9eccfd3abc1a55099d48395481da8005f05a662",
+    "en": "7/20 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:2",
+    "source_sha256": "1aaf66564a11448d185590875c2c4ded56fb1c68a6f1b1d422ed5e9e1461d5ac",
+    "en": "7/31 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:3",
+    "source_sha256": "43d388f1ad70813751e85acb2f608ec2ce18b02b04bf52d4e718f53801fe0f47",
+    "en": "7/31 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:4",
+    "source_sha256": "047e550c4a6f58413af83f8576f60a0450a3e597f57e6edb540205699c2d4c4b",
+    "en": "7/31 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:5",
+    "source_sha256": "5ccf3cc2b94cb045c14a219efb1aae614c43ec897404bb9ab60195450687e85f",
+    "en": "8/1 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:6",
+    "source_sha256": "af75995d65e863ee1292945ed2007be6bf6007687032c7a1d3dd728c9a906bf5",
+    "en": "8/1 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:7",
+    "source_sha256": "a56089895a35860da1c3783986fab4ff7530c4ff04fe01344f9614cd80807a0d",
+    "en": "8/1 Eve 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:8",
+    "source_sha256": "bdf3a1a011fc8fd30a12a2dbfac16345d0b636063f52d56cf4386f503cc84de8",
+    "en": "8/1 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:9",
+    "source_sha256": "f9d03ec57dd37af0db47efe9e75f4df6467d934a86fdd21edd5ce3f3b3142d40",
+    "en": "8/2 AM",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:10",
+    "source_sha256": "a10df692c44ac71eb914950414b5c31456247b79a5ea6938a98276d98d0de136",
+    "en": "8/2 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:11",
+    "source_sha256": "7c7dc68b4bb61627a42656ec5f5aa6df754464298a433431e5b982c53363fbf0",
+    "en": "8/2 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:12",
+    "source_sha256": "831afbe614245dd5b3830d65aa2f02cf9be0315bc3ab8ae53b5e39363a2dcfb5",
+    "en": "8/2 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:13",
+    "source_sha256": "b6bac4a590f33fb6e00f1807711988dd0f4f1dcaedbcdc4755454497b225fcf3",
+    "en": "8/3 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:14",
+    "source_sha256": "9241fedcde2b7cde44aae59fa91746f4e7f5a7d27b157972b23e4dfbb75ce6d5",
+    "en": "8/6 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:15",
+    "source_sha256": "fcc84f1b7d54e095b7d1add26fd490696329f0b46d5fa005a22c6376b6b40848",
+    "en": "8/6 Day 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:16",
+    "source_sha256": "40fb33cfa98ad10a4ca5b762cbf0326be3b53fdce75af7c3d05ef4af7cb9666d",
+    "en": "8/6 Eve",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:17",
+    "source_sha256": "43a1ff4913c1328b04edbcb243574e39b1b369ab930957b6d38e4b0b1f2a5611",
+    "en": "8/6 Night",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:18",
+    "source_sha256": "b5d27ef52898990cea5049945d5161532a63e1b62d357e60a6cdd2c7da9b9464",
+    "en": "8/6 Night 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:19",
+    "source_sha256": "83adce454f783a5b08685c230af059e7640ddce01e6d573148c4f81062e420e5",
+    "en": "8/6 Toto & Kon",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:20",
+    "source_sha256": "7f24a9ff6baaa0cd3054ce3dac6f6c9dd868fa44b1a690c09c72c8fc8b51bc22",
+    "en": "8/6 Kira & Mira",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:21",
+    "source_sha256": "b2cf788e791318de51b7b5b64238106b857099d8399a925f7890d466e16f6797",
+    "en": "8/6 Hou & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:22",
+    "source_sha256": "aa8a4d53e64897ab6ec609d6b11decf14a31083e5a8ebdc0859129eba9931b7a",
+    "en": "8/6 Hikaru & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:23",
+    "source_sha256": "d6f05c45e9bf4378f0aa5e80ab58d811ab7af85c96ce7060cce517359e6f9f6c",
+    "en": "8/7 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:24",
+    "source_sha256": "ea18136f1a991ff853d28aa8efb62a2fa20a6f54a90808de72ed7f39f7d14b56",
+    "en": "9/19 Day",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:25",
+    "source_sha256": "ed54bdedb97fee48170e784e8e970d23d46c3613423cf849dcb1c8851e6eecb7",
+    "en": "Bonus: Toto & Kon",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:26",
+    "source_sha256": "d555b7e06d1012a8cadddec224ccc5b996be223725f0c3a76456c6c38159c395",
+    "en": "Bonus: Kira & Mira",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:27",
+    "source_sha256": "64eb52efca12ed8cc02d52eb7c77066cc1501ac618e2c7f5b0cdb7bc5e25133c",
+    "en": "Bonus: Hou & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:06ufn_scenarioreplaylist:28",
+    "source_sha256": "4d3a48d092a501a3edfe203aa79d85c0b5883bf96322a956d839d8fb486a2390",
+    "en": "Bonus: Hikaru & Saka",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:0",
+    "source_sha256": "e34cf274e568b4d7ecde27174a0a64988fb792fc5f808d5b1f57fa66f14a7d23",
+    "en": "Konparu 4/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:1",
+    "source_sha256": "55419a01f24cb6c00c12bf52d21059de7399581ab48c8b26ee2dbe1cdb4217e3",
+    "en": "Konparu 4/10",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:2",
+    "source_sha256": "3ce100f164c8cefe32abdf3c71fdcc01dc010081b7f61978731c51046946649a",
+    "en": "Konparu 4/12",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:3",
+    "source_sha256": "37255a84e417d86c269fbeae0656da9419f1403b1c651b66c59bca0a86f822b0",
+    "en": "Konparu 4/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:4",
+    "source_sha256": "257931cb68219b0842f36f9ce91192a466735ea7ef1d721412cb32895ae0a79b",
+    "en": "Konparu 4/23",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:5",
+    "source_sha256": "affcd72741d240842d3d90ca4544b14548e7f24bc0d9c5fcc34b2eb9bf13dd30",
+    "en": "Konparu 4/24",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:6",
+    "source_sha256": "066b51ec2cbec79ba5fff338d78686c8cb7cdd23549bb7a27798747af1d2b7cd",
+    "en": "Konparu 5/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:7",
+    "source_sha256": "ba4c245649c0ab073430ae921727f03f9f8a61ab3865262e1f7856694b22b7e0",
+    "en": "Konparu 5/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:8",
+    "source_sha256": "35eb51c22ebcfad220bb5d7c07cb592a86ec4c51e2d27c97fd450cad24aa7cf1",
+    "en": "Konparu 5/8",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:9",
+    "source_sha256": "3b15dc3c79e8e2ec2225305bf7fc5ece1e5f8337d5d3b1431fc10af4661d459a",
+    "en": "Konparu 5/17",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:10",
+    "source_sha256": "620b0149b015e1e7c0c871ba6c1804c7e43d79baf6b20c1b1f6ec7241fb3bc2c",
+    "en": "Konparu 5/18",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:11",
+    "source_sha256": "b11f5389e594b852db89f52ad2657eed95e3e29307372b5e94ea5ad7146dd17d",
+    "en": "Konparu 6/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:12",
+    "source_sha256": "ec40267f5411298ccb1d5efe9cd7e7ff965576593e66a77d1a8dbed2095108fa",
+    "en": "Konparu 6/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:13",
+    "source_sha256": "0d07840e07669486ee86e7c2d23b76f303a060b6df606f3e3db1e724c1df5297",
+    "en": "Konparu 6/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:14",
+    "source_sha256": "69f437bc4fe912ae3e44752858da3b51ac0ef581567d544c1afc72f338f936ab",
+    "en": "Konparu 6/6",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:15",
+    "source_sha256": "f329da9bc8c87f57bae0f7e3e404e626b92cd309f6c0369146473e8e2df4fc5d",
+    "en": "Konparu 6/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:16",
+    "source_sha256": "33081d2a03b0360799ff84e749df650a3f6089670a09b2c7d0ef2d4c6cfb196a",
+    "en": "Konparu 7/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:17",
+    "source_sha256": "e09aa63372b153992af154f596e0f6d3357f2179ce8d8a72beb01aaecb8627e3",
+    "en": "Konparu 7/4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:18",
+    "source_sha256": "430e0d4fb55cd4920ad8dbbdbffd1ced92ef8bb0227c017c46cbc4b747e630ca",
+    "en": "Konparu 7/12",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:19",
+    "source_sha256": "0c9495c7b84704106400e1d2d02a160ceff400a52d16517bbf6ac17494913eda",
+    "en": "Konparu 7/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:02kon_scenarioreplaylist:20",
+    "source_sha256": "e403dac0082948e4f40faba5b5f4cfdca79fc10dc5a289e424c5cf18894b2bbb",
+    "en": "Konparu 7/22",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:0",
+    "source_sha256": "3c7286cba0d48546f4270f4035ae4d90ff8b885904017b92de2bdb4d77ee0428",
+    "en": "Kira 4/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:1",
+    "source_sha256": "4c608aab4913db13e356725ef5f5d667cb1912e8d599a8cd7412266724e80919",
+    "en": "Kira 4/14",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:2",
+    "source_sha256": "829f57c792ab547882f8c508d276f5c07e84828ea9b7cf9afae45ecd3f7bfd41",
+    "en": "Kira 4/17",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:3",
+    "source_sha256": "42c1df6d773f5672b03a07728113c06956f05be0fc7c26aa8b6982fce002e853",
+    "en": "Kira 4/23",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:4",
+    "source_sha256": "638ebf56eec428e3b076cbd61d289c396dbd58b9e68965f78f3709485f492ac5",
+    "en": "Kira 5/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:5",
+    "source_sha256": "fe7667c1f60c16c7d8c520bd1bec55ab7c7a6b8806e19e0f9e5948af56650f0c",
+    "en": "Kira 5/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:6",
+    "source_sha256": "613f0aab4837aa6bf4dec6a1fcd07ac05e16ee94fa3c962c0e0159910d08a782",
+    "en": "Kira 5/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:7",
+    "source_sha256": "06dbb588b34e8e8140f9234788e13fcaa50f6a310a3b65b490f3c2f0bf9c8a96",
+    "en": "Kira 5/8",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:8",
+    "source_sha256": "6d76dd9a301491d696dc1f6a9cbd8682fe21391c806094e0ae382556d340fec1",
+    "en": "Kira 5/15",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:9",
+    "source_sha256": "7cd4ed971dc7843453abc08c2b402583e6019b74a772a75c6185b0fd7e8475db",
+    "en": "Kira 5/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:10",
+    "source_sha256": "d495730ec302e283cee146162bb0b00c1ad04957f614addd325737c31517d73d",
+    "en": "Kira 6/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:11",
+    "source_sha256": "0fb7dafb1693619218549b27ed6aaca43d8c82d4668b3c17dab3153b38d036b7",
+    "en": "Kira 6/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:12",
+    "source_sha256": "adff32d53ad104b17e600ce6ea94787affeb16ecaa37fa5d54be034b8acbe442",
+    "en": "Kira 6/6",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:13",
+    "source_sha256": "af418a4f8bc52c1266a06c1e1b80b703898f1ff6b1935b9750703ffd81f6e4b2",
+    "en": "Kira 6/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:14",
+    "source_sha256": "b4aea4ceb555755364913de56f972d758c77f7b434c0d91c8d5864114f700ba0",
+    "en": "Kira 6/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:15",
+    "source_sha256": "78854e1f2d76777de13730898851c496ed71cd684ebf4179dc5d633d66116ab5",
+    "en": "Kira 7/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:16",
+    "source_sha256": "d9fc7b0ac9322eacae3c05e90f8c58bc13e9d18462a53e5ca428f20eb971f01c",
+    "en": "Kira 7/4",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:17",
+    "source_sha256": "d948a62a70d61eaa3dd328522349641c9b6377f9907326f1b7903a89c3c8a6e6",
+    "en": "Kira 7/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:18",
+    "source_sha256": "282fb2ec1a52ddbc9814cfd2013402b2fc91418d6b2ba7969004d63787845554",
+    "en": "Kira 7/6",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:19",
+    "source_sha256": "1ff6e6c77855434a469e63008e69c1554d614046a0678a2ba9572f0521393ea4",
+    "en": "Kira 7/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:20",
+    "source_sha256": "b36896a6518794bdd507018b8e7c46a8d2e866e580858426b4018cded5948628",
+    "en": "Kira 7/10",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:21",
+    "source_sha256": "b835c9d5712153a8e162d05ec77b9b84990b224e4d7318f688f8251225d33a24",
+    "en": "Kira 7/13",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:22",
+    "source_sha256": "8d87505e586cf4b2d75d58ef00f9e44ad3fa550f2f0b6fc6db16328ec6571044",
+    "en": "Kira 7/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:03kir_scenarioreplaylist:23",
+    "source_sha256": "cffa12f1530065479492765de29d3eebdf9001c986f872194e26affc66077fb0",
+    "en": "Kira 7/21",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:0",
+    "source_sha256": "b5b6c9fc44e25c0d9cf8337be0e702d458b98c4ea416bc9a311a3ec610ceaea6",
+    "en": "Totomaru 4/11",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:1",
+    "source_sha256": "c47cab897c78339fdb32721c36e3b653b3b1dbee1d6351af62f80d2533aa3534",
+    "en": "Totomaru 4/20",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:2",
+    "source_sha256": "20a13571ab7f3ad9654702f018c47b471f8da4908843a85d3eea05bd1ef0fe5a",
+    "en": "Totomaru 5/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:3",
+    "source_sha256": "bad7b67adfae837229889f573acb5af1064781ad5bd8eb8c6a93940339736cef",
+    "en": "Totomaru 5/3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:4",
+    "source_sha256": "faa33efe435b2687397d968eb6c4949a72150e45901fd35c6255a0973fee2ab9",
+    "en": "Totomaru 5/17",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:5",
+    "source_sha256": "76e4ec7743390032556af74b43fdea6c3aa3f3fc44592d7253df1a7a616f4123",
+    "en": "Totomaru 5/23",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:6",
+    "source_sha256": "89dd044bcfd76ba0da8430b0a9cd8d235e75cfed9a362377eeb2dc698feaa1aa",
+    "en": "Totomaru 5/26",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:7",
+    "source_sha256": "a582fbc9d05265c860c7465ce3a05feb5a5ce07ebb3e750c44f91869836b37e3",
+    "en": "Totomaru 6/1",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:8",
+    "source_sha256": "4cf3c2523eb74fe386191b45033129068168b05dd7e9d723583a4ae10141ad94",
+    "en": "Totomaru 6/2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:9",
+    "source_sha256": "3852afb97f9d1b6c68334ccf29faf523b2077cf610ab72769503941128e6e0ed",
+    "en": "Totomaru 6/5",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:10",
+    "source_sha256": "4f8cf8290a077360cde79f6ca731c3e8ffec6d99af5bf73c1c7261b590669c8b",
+    "en": "Totomaru 6/6",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:11",
+    "source_sha256": "a9acf312cf04bc64df4c55b3bfa35b127d38530a2a418ca0c3fbe329cb652a99",
+    "en": "Totomaru 6/7",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:12",
+    "source_sha256": "27c6e62f978b3cfeb453b2387855ac8c7bde3def8691611dd8aa4513a9c4643b",
+    "en": "Totomaru 6/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:13",
+    "source_sha256": "183a0bf92db701b1eb61e0ac988038a7d5d0441901ab0a56e38addf89c504f27",
+    "en": "Totomaru 6/27",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:14",
+    "source_sha256": "57e9890bc9d181e24a1d7671af901badde1f010df6b3ffd2720f310283af8975",
+    "en": "Totomaru 7/9",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:15",
+    "source_sha256": "235d6e96bb2981eb3e836b9774885108928d3b3335c19adcba68f161c10ac040",
+    "en": "Totomaru 7/16",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:16",
+    "source_sha256": "2609d805d2b7f6122f4620c20c994649cf583450ddfdbc935406621269751571",
+    "en": "Totomaru 7/16 2",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:17",
+    "source_sha256": "4d4c5c9154226c30eb7461e38a852182f853a23f46f84e602f6e0b8cbc82d110",
+    "en": "Totomaru 7/16 3",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:18",
+    "source_sha256": "976920d46f492d75606d42b1a5c4228bf7bc49dae905524b1db74d57469fd9d6",
+    "en": "Totomaru 7/17",
+    "stage": "proofread"
+  },
+  {
+    "id": "menu:01tot_scenarioreplaylist:19",
+    "source_sha256": "5c374f8de78cd85b9fa03ff5c8c75cdb21f86b2958e122d71df79d97478b1941",
+    "en": "Totomaru 7/20",
+    "stage": "proofread"
+  },
+  {
+    "id": "name_scene:keys",
+    "source_sha256": "be710b49e248f98af1b2acfb3bff9b76da51aa64e19a30a9acb760d5dd4a14c1",
+    "en": "ABCDEFGHIJKLM \nNOPQRSTUVWXYZ \nabcdefghijklm-\nnopqrstuvwxyz'\n1234567890.!? ",
+    "stage": "proofread"
+  },
+  {
+    "id": "name_scene:default",
+    "source_sha256": "be710b49e248f98af1b2acfb3bff9b76da51aa64e19a30a9acb760d5dd4a14c1",
+    "en": "Hinako Nakayama",
+    "stage": "proofread"
+  }
+]

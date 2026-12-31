@@ -1,0 +1,98 @@
+[
+  {
+    "id": "kbo2_title_menu_tsudukikara_off",
+    "source_sha256": "8217d610189fd84ab749872deb41e5f907ab866b65d1872ff316f6ce8e22b5d5",
+    "en": "Continue",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_option_off",
+    "source_sha256": "0b67e02e5b931905077901a2f556c40a45bb7e1033a92b85c7663ca3449739c5",
+    "en": "Options",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_scenesaisei_on",
+    "source_sha256": "abfce3a406b099303eb86278dbfcf9f92c27f55e67811918c5175591f78b2801",
+    "en": "Replay",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_tsudukikara_on",
+    "source_sha256": "b98bcae9ecc292dabc9913d6a9b1602d3dc1208766326f0e41936343a44153bb",
+    "en": "Continue",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_hajimekara_on",
+    "source_sha256": "22975976c7b74bb6fdf5fd63b59813ec33dbfd285bd84a85ae9159c3185663f9",
+    "en": "New Game",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_option_on",
+    "source_sha256": "8fed51bc1fc2de05082c1438a60bcf4f2d2e132262215328f3b96691bd91a3e8",
+    "en": "Options",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_scenesaisei_off",
+    "source_sha256": "6bc311ba453dd15320b650e5ca97423bca20d204a29c526a3d15de1401616058",
+    "en": "Replay",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_dougakansyou_on",
+    "source_sha256": "9d40e7e730418d28e61065c1ceb61b469a2c7096e7ddc468eedb6dd27b054364",
+    "en": "Movies",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_extra_off",
+    "source_sha256": "5704476651646f798c225d0578654f2cbebf626693621308b23bfcea9dfc7056",
+    "en": "Extras",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_ongakukannsyou_on",
+    "source_sha256": "132404db82442dd361cc5c5c63241cb6c5fc71e2c97d1de343506444922c330c",
+    "en": "Music",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_extra_on",
+    "source_sha256": "3ec9cd26a8b45b801452c8c185b21ae645ce0b335dfba46c96d2ffc669584046",
+    "en": "Extras",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_title_menu_hajimekara_off",
+    "source_sha256": "38af05ea68a562024754164cf16370811b3841c7f2f2133c85187b4cca520479",
+    "en": "New Game",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_gazousyu_on",
+    "source_sha256": "9bc70368224dc02a9d525b728346dcb3e150a88d2597e0e5b6fc7b1ad10c5ed8",
+    "en": "Gallery",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_ongakukannsyou_off",
+    "source_sha256": "895d5cc3bd2752bc817e0cbb55a0c276f7797d66205f4b6904076bc1723e4941",
+    "en": "Music",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_gazousyu_off",
+    "source_sha256": "09c08dd9556fac23f258f5cb319f9ddb0978844c74e29bdf83813b97bcd61d8f",
+    "en": "Gallery",
+    "stage": "proofread"
+  },
+  {
+    "id": "kbo2_dougakansyou_off",
+    "source_sha256": "6b00f44dd8eccf91bc30c94234af7877115c0d730cab2f4f4240450719a8fdd8",
+    "en": "Movies",
+    "stage": "proofread"
+  }
+]
