@@ -18,7 +18,7 @@ A test on a real Vita would help most. See [Status](#status) for what still need
 
 ## Play it
 
-**No patch has been published yet.** The current development build is 0.1.48. It covers:
+**[Download v0.8.0](https://github.com/retro-trans/Kenka-Bancho-Otome-2nd-Rumble/releases/tag/v0.8.0)**, the first public release. It covers:
 
 - All 49,690 lines of story text and 594 choices, including every route.
 - Menus, settings, battle text, taunts, tutorials and the help pictures.
@@ -26,9 +26,33 @@ A test on a real Vita would help most. See [Status](#status) for what still need
 
 Voices, the manual and the movies stay in Japanese. So do the time of day and the route name in save slots.
 
-The build is a set of xdelta patches for eight game files, plus a small taiHEN plugin that the name screen needs. It has only been tested in
-the [headless Vita3K fork](https://github.com/headless-emu/vita3k/tree/headless), **not on a real Vita**. Installation steps will be added here
-with the first release.
+The translation is made by machine and no human has proofread it yet. It has only been tested in the Vita3K emulator.
+
+### Apply
+
+You need the original Japanese PKG and its matching licence (`work.bin` or `.rif`) from your own copy.
+[How to get work.bin](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/VITA_WORK_BIN.md) (use the folder `PCSG01241`).
+
+| Required input | Size | SHA-256 |
+| --- | --- | --- |
+| Japanese PKG, PCSG01241 v01.00 | 1,711,690,032 bytes | `ace29ec2c9ac11cfce67c649cfa4fbef7ac4a86c0ca19e3833d6b700e5510f4a` |
+
+**Vita3K, with Retro Trans (Windows):**
+
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic** and click **Refresh catalog**.
+2. Select your PKG and licence, choose a new file name and click **Patch**. Keep 10 GB free.
+3. In Vita3K, choose **File > Install .pkg** and select the English PKG and the same licence.
+4. Install the name plugin. **You cannot type a name without it.** Download `Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-name-plugin.zip`
+   and copy `kbo2_name.suprx` and `config.txt` to `ux0/tai` in your Vita3K data folder. If you already have a `config.txt` there, add the
+   two lines to it instead.
+
+**By hand:** select `Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-Vita-PKG-patches.zip` under **Local patch** on the **Vita** tab of Retro
+Trans. Or patch the eight files of a decrypted copy with xdelta3 and `Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-file-patches.zip`. Its
+README lists the checksums, and it includes the plugin.
+
+**Real Vita:** never tested. The plugin may not load on a console. See the [hardware risks](docs/coverage.md#name-entry).
+
+**Saves:** keep a copy first. A save from an older English build loaded correctly. Saves from the Japanese version have not been tested.
 
 ## Translate it
 
@@ -78,7 +102,9 @@ python -B tools/patch_game.py
 ```
 
 Run them in this order. Each tool checks that your files match the original release, and stops if they don't. The last one creates
-`work/output/PCSG01241-0.1.48.zip`; create the `work/output` folder first.
+`work/output/PCSG01241-0.8.0.zip`; create the `work/output` folder first.
+
+To make the release files, run `tools/release.py`. Its first lines explain the three steps.
 
 ## Do not sell this
 

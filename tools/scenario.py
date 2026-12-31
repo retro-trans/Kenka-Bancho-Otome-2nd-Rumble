@@ -19,7 +19,7 @@ RUBY = re.compile(r"\[[^][]+'[^][]+\]")
 TOKEN = re.compile(r"\[[^][]+\]")
 SKIP = {"chara_info", "face_info", "口データについて"}
 TRANSLATIONS = WORK / "translation/en/scenario.en.json"
-BUILD = "0.1.48"
+BUILD = "0.8.0"
 
 
 def records(scene, script):

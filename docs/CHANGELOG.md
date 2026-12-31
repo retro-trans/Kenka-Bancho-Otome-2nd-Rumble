@@ -1,5 +1,11 @@
 ﻿# Changelog
 
+## 0.8.0 - 2026-12-31
+- First public release. The eight patched game files are identical to 0.1.48.
+- Fixed the plugin so that a save with the Japanese default name also becomes Hinako when it is loaded from the story menu. Not yet tested in game.
+- Added a Vita3K package for Retro Trans Automatic, which builds an English PKG from the original one. The name entry plugin is a separate download.
+- Verified all eight deltas. Retro Trans 0.5.30 built the English PKG, installed it in a separate Vita3K and matched all 191 files.
+
 ## 0.1.48 - 2026-12-31
 - Rebuilt name entry with one English keyboard, following the first game. Letters are typed directly without a popup. Names hold up to 12 letters and cannot start with a space.
 - The default name is Hinako. The speaker plate shows Hinako Nakayama, or the given name alone when it is longer than six letters. New saves show the given name. Older saves with the Japanese default load as Hinako.

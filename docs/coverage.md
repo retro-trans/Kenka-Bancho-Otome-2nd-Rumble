@@ -1,6 +1,6 @@
-# PCSG01241 English coverage · 0.1.48
+# PCSG01241 English coverage · 0.8.0
 
-English preview for PCSG01241. All eight deltas reproduced the expected files. All routes have English scripts. See the playtest report for the scenes checked in Vita3K.
+English translation for PCSG01241. All eight deltas reproduced the expected files. All routes have English scripts. See the playtest report for the scenes checked in Vita3K.
 
 ## Source
 
@@ -76,9 +76,13 @@ The next untranslated line in the ceremony is `00_04_03_03:488`. The 0.1.3 batch
 
 The speaker pass preserves the original identity key and supplies an English display alias. Of 27,463 headers, 34 remain in excluded tables or notes. The default player name still appears in Japanese. Confirm secondary names and long labels in the renderer. The battle pass reviewed the spoken and defeat lines against the original table order, including repeated variants, and checked all embedded LF/CR pairs. Battle gameplay, timed taunts and reactions remain untested. The timed taunt table has nine expression groups. The reaction table has 385 slots.
 
-## Name entry in 0.1.48
+## Release 0.8.0
 
-`tools/name_native.py` builds a taiHEN plugin that changes 17 places in MonoAssembliesPSP2.suprx in memory. The file on disk stays original. The plugin checks the module NID `5D425D55` first and does nothing on a mismatch. `tools/name_scene.py` lays out the keyboard in Media/level12.
+The patched files are identical to 0.1.48. The plugin has one more change, for old default names in loaded saves, which still needs a boot test. Retro Trans 0.5.30 rebuilt the PKG and matched all 191 installed files. Retro Trans cannot install the taiHEN plugin or make a rePatch overlay for these file types, so the plugin is a manual step and there is no package for a real Vita. The plugin was played in the headless Vita3K fork. Its taiHEN loader is the same source file as in official Vita3K on 2026-12-31.
+
+## Name entry
+
+`tools/name_native.py` builds a taiHEN plugin that changes 18 places in MonoAssembliesPSP2.suprx in memory. The file on disk stays original. The plugin checks the module NID `5D425D55` first and does nothing on a mismatch. `tools/name_scene.py` lays out the keyboard in Media/level12.
 
 Real hardware risks:
 - The plugin is required. Without it, the new keyboard layout runs with the original input code and does not work.
@@ -87,7 +91,7 @@ Real hardware risks:
 
 Names of 12 average letters fit the plate and backlog. Very wide names are cut off there. Twelve W's show ten on the plate and nine in the backlog. The name inside dialogue text first appears on May 3 and has not been seen in game.
 
-Preview ZIP SHA-256 is `CB126222102CDED68D5CD650A1D0BF59F5670B7AB04CDDB0C290A1EC7ECC4402`.
+0.1.48 ZIP SHA-256 is `CB126222102CDED68D5CD650A1D0BF59F5670B7AB04CDDB0C290A1EC7ECC4402`.
 
 ## Review through 0.1.47
 

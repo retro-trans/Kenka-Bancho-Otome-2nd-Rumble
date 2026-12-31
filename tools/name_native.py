@@ -29,7 +29,7 @@ MACROS = r"""
 """
 
 ROUTINES = MACROS+r"""
-.globl show_key, press_key, show_name, start_form, plate_name
+.globl show_key, press_key, show_name, start_form, plate_name, load_name
 @ r7 is the NameInput object. +0x10 key texts, +0x1c default name, +0x20 name texts, +0x28 cursor,
 @ +0x34 the hidden text with every key in reading order, then the caret.
 get_text:
@@ -149,10 +149,37 @@ plate_name:
     mov r1, r2
     bl string_concat
     pop {r4, pc}
+
+@ Loading a save: r1 is the saved name, r0 where it goes. The original default (three kana) becomes Hinako.
+@ The game's own check runs when the story scene starts, which is too early for a load from the story menu.
+load_name:
+    cmp r1, #0
+    beq 1f
+    ldr r2, [r1, #8]
+    cmp r2, #3
+    bne 1f
+    ldr r2, [r1, #12]
+    movw r3, #0x3072
+    movt r3, #0x306A
+    cmp r2, r3
+    bne 1f
+    ldrh r2, [r1, #16]
+    movw r3, #0x3053
+    cmp r2, r3
+    bne 1f
+    ldr r2, 3f
+2:  add r2, pc, r2
+    ldr r2, [r2]
+    ldr r2, [r2]
+    cmp r2, #0
+    movne r1, r2
+1:  str r1, [r0]
+    b load_end
+3:  .word hinako_slot - 2b - 8
 """
 
 SYMBOLS = dict(main_input=0x106D74, main_error=0x106DC8, main_end=0x108470, update_end=0x1088A0,
-               start_end=0x1061E0, name_slot=0x106DA8, sound_slot=0x106E20, play_sound=0x929D8,
+               start_end=0x1061E0, name_slot=0x106DA8, sound_slot=0x106E20, hinako_slot=0x05B574, load_end=0x2ECFE0, play_sound=0x929D8,
                string_concat=PLT+14*16, string_substring=PLT+468*16, name_update=PLT+1046*16)
 
 HOOK = MACROS+r"""
@@ -366,6 +393,7 @@ def patches(folder):
         (0,0x1085F0,0xE3A06000,branch(0x1085F0,symbols["show_name"]),"show the name as one text"),
         (0,0x105F80,0xE59F0000,branch(0x105F80,symbols["start_form"]),"replace an old Japanese name"),
         (0,0x05B4A8,0xE59F0000,branch(0x05B4A8,0x05B53C),"turn the old default into Hinako after a load"),
+        (0,0x2ECFDC,0xE5801000,branch(0x2ECFDC,symbols["load_name"]),"turn the old default into Hinako in a loaded save"),
         (0,0x07B734,0xEB0D0B8D,branch(0x07B734,symbols["plate_name"],True),"speaker plate order"),
         (0,0x2EA59C,0xE5922000,word(0xE3A02000),"given name only in the save list"),
         (0,0x2EA7CC,0xE5922000,word(0xE3A02000),"given name only in the save list"),
