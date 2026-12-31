@@ -2,7 +2,7 @@
 
 ## 0.8.0 - 2026-12-31
 - First public release. The eight patched game files are identical to 0.1.48.
-- Fixed the plugin so that a save with the Japanese default name also becomes Hinako when it is loaded from the story menu. Not yet tested in game.
+- Fixed the plugin so that a save with the Japanese default name also becomes Hinako when it is loaded from the story menu. Checked the name plate and backlog in Vita3K.
 - Added a Vita3K package for Retro Trans Automatic, which builds an English PKG from the original one. The name entry plugin is a separate download.
 - Verified all eight deltas. Retro Trans 0.5.30 built the English PKG, installed it in a separate Vita3K and matched all 191 files.
 

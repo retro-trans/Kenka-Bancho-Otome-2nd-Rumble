@@ -78,7 +78,7 @@ The speaker pass preserves the original identity key and supplies an English dis
 
 ## Release 0.8.0
 
-The patched files are identical to 0.1.48. The plugin has one more change, for old default names in loaded saves, which still needs a boot test. Retro Trans 0.5.30 rebuilt the PKG and matched all 191 installed files. Retro Trans cannot install the taiHEN plugin or make a rePatch overlay for these file types, so the plugin is a manual step and there is no package for a real Vita. The plugin was played in the headless Vita3K fork. Its taiHEN loader is the same source file as in official Vita3K on 2026-12-31.
+The patched files are identical to 0.1.48. The plugin has one more change, for old default names in loaded saves, checked in game. Retro Trans 0.5.30 rebuilt the PKG and matched all 191 installed files. Retro Trans cannot install the taiHEN plugin or make a rePatch overlay for these file types, so the plugin is a manual step and there is no package for a real Vita. The plugin was played in the headless Vita3K fork. Its taiHEN loader is the same source file as in official Vita3K on 2026-12-31.
 
 ## Name entry
 
